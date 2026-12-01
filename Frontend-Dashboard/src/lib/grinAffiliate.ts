@@ -68,10 +68,11 @@ export function getGrinAffiliate(): GrinAffiliateApi | null {
 
 function ensureGrinOptions(): void {
   if (typeof window === "undefined") return;
+  // Keep SDK defaults (trackOnLoad: true) so GRIN install verify works.
   window.GrinOptions = {
-    debug: process.env.NODE_ENV !== "production",
+    debug: false,
     attributionWindow: 90,
-    trackOnLoad: false,
+    trackOnLoad: true,
     useLocalStorage: true,
     useCookies: true,
     ...(window.GrinOptions || {}),

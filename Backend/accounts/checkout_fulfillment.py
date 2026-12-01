@@ -239,6 +239,12 @@ def checkout_success_json_response(
     auth_token, _ = Token.objects.get_or_create(user=user)
     referral_ids = _safe_affiliate_referral_ids(user)
     _record_checkout_affiliate_sale(session, session_meta, user.email, paid_amount, paid_currency)
+    try:
+        from accounts.views import _record_grin_order_paid
+
+        _record_grin_order_paid(session, user.email, paid_amount, paid_currency)
+    except Exception:
+        pass
     return JsonResponse(
         {
             "message": "Payment successful.",

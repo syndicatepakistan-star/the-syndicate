@@ -653,6 +653,16 @@ STRIPE_CHECKOUT_PAYMENT_METHOD_TYPES = tuple(
 ) or ("card", "link")
 DEFAULT_CURRENCY = (_strip_optional_quotes(os.environ.get("DEFAULT_CURRENCY") or "usd")).lower()
 
+# --- GRIN custom-platform sale verification (brand → GRIN webhooks) ---
+# Store ID + signing secret from GRIN Settings → Store & Tracking.
+# Docs: POST https://evt.grin.ai/v1/webhooks/orders with x-grin-* headers.
+GRIN_STORE_ID = (os.environ.get("GRIN_STORE_ID") or "").strip()
+GRIN_WEBHOOK_SECRET = (os.environ.get("GRIN_WEBHOOK_SECRET") or "").strip()
+GRIN_WEBHOOK_URL = (
+  (os.environ.get("GRIN_WEBHOOK_URL") or "").strip()
+  or "https://evt.grin.ai/v1/webhooks/orders"
+)
+
 # --- Klaviyo (Syn Diagnosis quiz emails only) ---
 # Private API key: Klaviyo → Settings → API keys → Create Private API Key
 #   (scopes: lists:write, profiles:write, subscriptions:write)

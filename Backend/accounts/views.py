@@ -528,6 +528,24 @@ def _affiliate_attribution_payload(session_meta: dict) -> dict:
   }
 
 
+def _record_grin_order_paid(session, email: str, paid_amount: float, paid_currency: str) -> None:
+  """Notify GRIN so browser conversion claims can be verified (sale verification)."""
+  try:
+    from accounts.grin_webhooks import send_grin_order_paid_tracking
+
+    session_id = str(getattr(session, "id", "") or "").strip()
+    if not session_id or not (paid_amount and float(paid_amount) > 0):
+      return
+    send_grin_order_paid_tracking(
+      order_id=session_id,
+      total_price=paid_amount,
+      currency=paid_currency or settings.DEFAULT_CURRENCY,
+      email=email,
+    )
+  except Exception:
+    logger.exception("Checkout succeeded but GRIN order.paid.tracking failed")
+
+
 def _record_checkout_affiliate_sale(session, session_meta: dict, email: str, paid_amount: float, paid_currency: str) -> None:
   attr = _affiliate_attribution_payload(session_meta)
   plan_label = attr.get("plan_label") or "checkout-purchase"
@@ -1912,6 +1930,7 @@ def claim_checkout_verify_otp_view(request):
     paid_currency=paid_currency,
   )
   _record_checkout_affiliate_sale(session, session_meta, user.email, paid_amount, paid_currency)
+  _record_grin_order_paid(session, user.email, paid_amount, paid_currency)
 
   auth_token, _ = Token.objects.get_or_create(user=user)
   af_profile = ensure_affiliate_profile_for_existing_user(user)
@@ -2198,6 +2217,30 @@ def stripe_webhook_view(request):
       checkout_kind = str(meta.get("checkout_kind", "") or "").strip().lower()
       payment_status = str(data_object.get("payment_status", "") or "").strip().lower()
       session_id = str(data_object.get("id", "") or "").strip()
+      # GRIN sale verification: report paid sessions even for guest (OTP is separate).
+      if payment_status == "paid" and session_id:
+        try:
+          paid_currency = str(data_object.get("currency") or settings.DEFAULT_CURRENCY).lower()
+          paid_minor_total = int(data_object.get("amount_total") or 0)
+          paid_amount = round(paid_minor_total / 100, 2)
+          details = data_object.get("customer_details") or {}
+          details_email = ""
+          if isinstance(details, dict):
+            details_email = str(details.get("email") or "").strip()
+          customer_email = str(
+            data_object.get("customer_email") or details_email or meta.get("email") or ""
+          ).strip()
+          _record_grin_order_paid(
+            type("S", (), {"id": session_id})(),
+            customer_email,
+            paid_amount,
+            paid_currency,
+          )
+        except Exception:
+          logging.getLogger(__name__).exception(
+            "stripe webhook GRIN order.paid failed session_id=%s",
+            session_id,
+          )
       if checkout_kind != "guest" and payment_status == "paid" and session_id:
         try:
           session = stripe.checkout.Session.retrieve(session_id)

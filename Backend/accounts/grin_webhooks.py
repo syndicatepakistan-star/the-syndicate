@@ -95,8 +95,15 @@ def post_grin_event(
 
 
 def send_grin_ping(*, event_id: str | None = None) -> dict[str, Any]:
-  """Signing self-test. Body is empty object; no other side effects."""
-  return post_grin_event(event="ping", payload={}, event_id=event_id or f"ping:{uuid.uuid4()}")
+  """
+  Signing self-test.
+  Body must include event envelope — raw {} fails schema after signature verifies.
+  """
+  return post_grin_event(
+    event="ping",
+    payload={"event": "ping", "data": {}},
+    event_id=event_id or f"ping:{uuid.uuid4()}",
+  )
 
 
 def send_grin_order_paid_tracking(
@@ -109,7 +116,7 @@ def send_grin_order_paid_tracking(
   event_id: str | None = None,
 ) -> dict[str, Any]:
   """
-  Tracking-only order.paid — minimum fields GRIN needs to verify a sale.
+  order.paid — minimum fields GRIN needs to verify a sale.
   order_id must match GrinAffiliate.conversion({ orderId }) from the frontend.
   """
   oid = (order_id or "").strip()
@@ -123,7 +130,7 @@ def send_grin_order_paid_tracking(
     return {"ok": False, "skipped": True, "error": "non_positive_total"}
 
   cur = (currency or "USD").strip().upper() or "USD"
-  payload: dict[str, Any] = {
+  data: dict[str, Any] = {
     "id": oid,
     "total_price": f"{total:.2f}",
     "currency": cur,
@@ -131,10 +138,11 @@ def send_grin_order_paid_tracking(
   }
   em = (email or "").strip()
   if em:
-    payload["email"] = em
+    data["email"] = em
 
+  # Production webhook allows event names: order.paid, ping, etc. (not *.tracking).
   return post_grin_event(
-    event="order.paid.tracking",
-    payload=payload,
-    event_id=event_id or f"order.paid.tracking:{oid}",
+    event="order.paid",
+    payload={"event": "order.paid", "data": data},
+    event_id=event_id or f"order.paid:{oid}",
   )

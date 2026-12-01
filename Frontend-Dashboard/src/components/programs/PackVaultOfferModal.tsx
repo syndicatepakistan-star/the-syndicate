@@ -163,7 +163,7 @@ export function PackVaultOfferModal({
     if (isTradingPack && group.parent) {
       const parent = group.parent;
       return (
-        <LazyVaultModuleCell key={parent.plan} minHeight="clamp(14rem,32vw,18rem)">
+        <LazyVaultModuleCell key={parent.plan} minHeight="clamp(17rem,34vw,20rem)">
           <PlanOfferCard
             offer={parent}
             size="module"
@@ -186,7 +186,7 @@ export function PackVaultOfferModal({
       const offer = group.offers[0];
       if (!offer) return null;
       return (
-        <LazyVaultModuleCell key={offer.plan} minHeight="clamp(13rem,30vw,17rem)">
+        <LazyVaultModuleCell key={offer.plan} minHeight="clamp(16.5rem,32vw,19rem)">
           {renderOfferCard(offer)}
         </LazyVaultModuleCell>
       );
@@ -197,7 +197,7 @@ export function PackVaultOfferModal({
 
     return (
       <section key={parent.plan} id={sectionId} className="scroll-mt-6 space-y-4">
-        <LazyVaultModuleCell minHeight="clamp(14rem,32vw,18rem)">
+        <LazyVaultModuleCell minHeight="clamp(17rem,34vw,20rem)">
           <PlanOfferCard
             offer={parent}
             size="module"
@@ -225,7 +225,7 @@ export function PackVaultOfferModal({
               {group.offers.map((offer, lessonIndex) => (
                 <LazyVaultModuleCell
                   key={offer.plan}
-                  minHeight={lessonIndex < 4 ? "clamp(11rem,26vw,14rem)" : "clamp(10rem,24vw,13rem)"}
+                  minHeight={lessonIndex < 4 ? "clamp(14rem,28vw,17rem)" : "clamp(13rem,26vw,16rem)"}
                 >
                   {renderOfferCard(offer)}
                 </LazyVaultModuleCell>

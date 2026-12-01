@@ -805,17 +805,19 @@ export function PlaylistCardsSection({
               ) : (
                 <div className={PROGRAM_CARD_STATS_SLOT} aria-hidden />
               )}
+              <div
+                className={cn(
+                  "mt-auto flex shrink-0 flex-col gap-1.5",
+                  PROGRAM_CARD_MOBILE_ACTIONS_FACE,
+                )}
+              >
               {hasPublicDemo(playlistDemoPlan(pl)) ? (
-                <div className={cn("mt-auto shrink-0", PROGRAM_CARD_MOBILE_ACTIONS_FACE)}>
+                <div className="shrink-0">
                   <PackDemoWatchButton plan={playlistDemoPlan(pl)} compact />
                 </div>
               ) : null}
               <div
-                className={cn(
-                  "grid grid-cols-2 gap-1.5 sm:gap-2",
-                  PROGRAM_CARD_MOBILE_ACTIONS_FACE,
-                  hasPublicDemo(playlistDemoPlan(pl)) ? "mt-1" : "mt-auto",
-                )}
+                className="grid grid-cols-2 gap-1.5 sm:gap-2"
               >
                 <button
                   type="button"
@@ -845,6 +847,7 @@ export function PlaylistCardsSection({
                         ? "In bucket"
                         : "Unlock"}
                 </button>
+              </div>
               </div>
             </div>
           </div>

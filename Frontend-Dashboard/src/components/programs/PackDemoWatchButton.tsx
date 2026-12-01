@@ -56,9 +56,11 @@ export function PackDemoWatchButton({
   const demoUrl = resolvePackDemoUrl(plan);
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [loadError, setLoadError] = useState(false);
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const hlsRef = useRef<HlsInstance | null>(null);
   const label = compact ? MODULE_DEMO_LABEL : VIMEO_PACK_DEMO_LABEL;
+  const hlsDemo = Boolean(demoUrl && isHlsDemoUrl(demoUrl));
 
   useEffect(() => setMounted(true), []);
   useModalScrollLock(open);
@@ -73,73 +75,67 @@ export function PackDemoWatchButton({
   }, [open]);
 
   useEffect(() => {
-    if (!open || !demoUrl) return;
-    const video = videoRef.current;
-    if (!video) return;
+    if (!open) setLoadError(false);
+  }, [open]);
 
-    let cancelled = false;
-
-    const destroyHls = () => {
-      const hls = hlsRef.current;
-      hlsRef.current = null;
-      if (hls) {
-        try {
-          hls.destroy();
-        } catch {
-          // ignore
-        }
-      }
-    };
-
-    destroyHls();
-
-    if (!isHlsDemoUrl(demoUrl)) {
-      video.src = demoUrl;
-      video.load();
-      return () => {
-        cancelled = true;
-        video.removeAttribute("src");
-        video.load();
-      };
+  const destroyHls = useCallback(() => {
+    const hls = hlsRef.current;
+    hlsRef.current = null;
+    if (!hls) return;
+    try {
+      hls.destroy();
+    } catch {
+      // ignore
     }
+  }, []);
 
-    // Safari / iOS: native HLS
-    if (video.canPlayType("application/vnd.apple.mpegurl")) {
-      video.src = demoUrl;
-      video.load();
-      return () => {
-        cancelled = true;
-        video.removeAttribute("src");
-        video.load();
-      };
-    }
+  /** Attach media once the portal <video> exists (avoids blank player from null ref). */
+  const bindVideoEl = useCallback(
+    (el: HTMLVideoElement | null) => {
+      videoRef.current = el;
+      destroyHls();
+      if (!el || !demoUrl || !open) return;
 
-    void loadHlsModule().then((mod) => {
-      if (cancelled || !videoRef.current) return;
-      const Hls = mod.default;
-      if (!Hls.isSupported()) {
-        videoRef.current.src = demoUrl;
-        videoRef.current.load();
+      setLoadError(false);
+
+      if (!isHlsDemoUrl(demoUrl)) {
+        // MP4: native src on the element is enough (also set in JSX).
         return;
       }
-      const hls = new Hls({ enableWorker: true });
-      hlsRef.current = hls;
-      hls.loadSource(demoUrl);
-      hls.attachMedia(videoRef.current);
-    });
 
-    return () => {
-      cancelled = true;
-      destroyHls();
-      if (videoRef.current) {
-        videoRef.current.removeAttribute("src");
-        videoRef.current.load();
+      if (el.canPlayType("application/vnd.apple.mpegurl")) {
+        el.src = demoUrl;
+        el.load();
+        return;
       }
-    };
-  }, [open, demoUrl]);
+
+      void loadHlsModule()
+        .then((mod) => {
+          if (videoRef.current !== el) return;
+          const Hls = mod.default;
+          if (!Hls.isSupported()) {
+            el.src = demoUrl;
+            el.load();
+            return;
+          }
+          const hls = new Hls({ enableWorker: true });
+          hlsRef.current = hls;
+          hls.on(Hls.Events.ERROR, (_event, data) => {
+            if (data?.fatal) setLoadError(true);
+          });
+          hls.loadSource(demoUrl);
+          hls.attachMedia(el);
+        })
+        .catch(() => setLoadError(true));
+    },
+    [demoUrl, destroyHls, open],
+  );
+
+  useEffect(() => () => destroyHls(), [destroyHls]);
 
   const onOpen = useCallback(() => {
     if (!demoUrl) return;
+    setLoadError(false);
     setOpen(true);
   }, [demoUrl]);
 
@@ -203,19 +199,34 @@ export function PackDemoWatchButton({
                     <X className="h-4 w-4" aria-hidden />
                   </button>
                 </div>
-                <div className="aspect-video w-full bg-black">
+                <div className="relative aspect-video w-full bg-black">
                   <video
-                    ref={videoRef}
+                    ref={bindVideoEl}
                     key={demoUrl}
                     controls
                     playsInline
                     preload="metadata"
+                    // MP4: set src in JSX so the portal never mounts with an empty player.
+                    src={hlsDemo ? undefined : demoUrl}
                     className="h-full w-full"
-                  >
-                    <a href={demoUrl} target="_blank" rel="noopener noreferrer">
-                      Open demo video
-                    </a>
-                  </video>
+                    onError={() => setLoadError(true)}
+                  />
+                  {loadError ? (
+                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-black/85 px-4 text-center">
+                      <p className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-white/80">
+                        Demo failed to load
+                      </p>
+                      <a
+                        href={demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-lg border border-white/35 bg-white/10 px-3 py-2 font-mono text-[11px] font-black uppercase tracking-[0.12em] text-white hover:border-white/55"
+                      >
+                        Open demo video
+                        <ExternalLink className="h-3.5 w-3.5 opacity-80" aria-hidden />
+                      </a>
+                    </div>
+                  ) : null}
                 </div>
               </div>
             </div>,

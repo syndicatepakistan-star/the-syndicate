@@ -399,12 +399,13 @@
 .plan-offer-card--vault-module {
   width: calc(100% - 20px);
   max-width: calc(100% - 20px);
-  min-height: calc(13rem - 10px);
+  /* Room for cover + title + Watch Demo + Details/Unlock (was clipping the demo). */
+  min-height: calc(16.5rem - 10px);
 }
 
 @media (min-width: 640px) {
   .plan-offer-card--vault-module {
-    min-height: calc(15rem - 10px);
+    min-height: calc(18.5rem - 10px);
   }
 }
 

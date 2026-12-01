@@ -254,7 +254,7 @@ export function PlanOfferCard({
         isElitePrimary && isLarge && !isVaultHero && "sm:min-h-[34rem]",
         midTicketPack && isLarge && !isVaultHero && "sm:min-h-[34rem]",
         isVaultHero && "plan-offer-card--vault-hero mr-auto w-full max-w-[min(100%,20.5rem)] min-h-0 sm:max-w-[24rem]",
-        isModule && "mx-auto h-full w-full min-h-[13rem] max-h-full sm:min-h-[15rem]",
+        isModule && "mx-auto h-full w-full min-h-[16.5rem] max-h-full sm:min-h-[18.5rem]",
         tradingMobileProgramFace && "max-xl:min-h-0",
         isCompact && "w-[min(90vw,272px)] shrink-0 sm:w-[260px] lg:w-[276px] min-h-[18rem] sm:min-h-[20rem]"
       )}
@@ -656,14 +656,13 @@ export function PlanOfferCard({
                       </div>
                     ))}
                   </div>
-                ) : (
+                ) : isModule ? null : (
                   <ReadMoreText
                     text={offer.teaser}
-                    maxLines={isLarge && isPack ? 6 : isModule ? 5 : 5}
+                    maxLines={isLarge && isPack ? 6 : 5}
                     className={cn(
                       isLarge && isPack && "mt-1",
                       isLarge && !isPack && "mt-1.5",
-                      isModule && "mt-1.5",
                       isCompact && "mt-1",
                       tradingMobileProgramFace && "hidden xl:block"
                     )}
@@ -671,25 +670,26 @@ export function PlanOfferCard({
                       "text-left font-medium text-white/72",
                       isLarge && isPack && "text-[11px] sm:text-[12px]",
                       isLarge && !isPack && "text-[11px] sm:text-[13px]",
-                      isModule && "text-[9px] sm:text-[10px]",
                       isCompact && isPack && "text-[9px] sm:text-[10px]",
                       isCompact && !isPack && "text-[9px] sm:text-[10px]"
                     )}
-                    buttonClassName={isModule || isCompact ? "text-[9px]" : undefined}
+                    buttonClassName={isCompact ? "text-[9px]" : undefined}
                     onReadMore={() => setDescriptionOpen(true)}
                   />
                 )
               ) : null}
               <span className="sr-only">_</span>
 
+              {/* Keep demo + actions in a non-shrinking footer — short vault cards were clipping Watch Demo. */}
+              <div
+                className={cn(
+                  "relative z-10 mt-auto flex shrink-0 flex-col",
+                  isModule && "gap-1.5",
+                  tradingMobileProgramFace && "max-xl:mt-auto",
+                )}
+              >
               {isModule && hasPublicDemo(offer.plan) ? (
-                <div
-                  className={cn(
-                    "relative z-10 shrink-0",
-                    isModule && "mt-2",
-                    tradingMobileProgramFace && "max-xl:mt-auto",
-                  )}
-                >
+                <div className="shrink-0">
                   <PackDemoWatchButton plan={offer.plan} compact />
                 </div>
               ) : null}
@@ -697,12 +697,11 @@ export function PlanOfferCard({
               <div
                 className={cn(
                   hidePrimaryAction ? "grid grid-cols-1" : "grid grid-cols-2",
-                  "relative z-10 mt-auto shrink-0",
+                  "shrink-0",
                   isLarge && isPack && "gap-1.5 pt-2 sm:gap-2",
                   isLarge && !isPack && "gap-2 pt-2 sm:gap-2.5",
-                  isModule && "mt-2 gap-1",
-                  isModule && hasPublicDemo(offer.plan) && "mt-1",
-                  tradingMobileProgramFace && "max-xl:mt-auto max-xl:gap-1.5",
+                  isModule && "gap-1",
+                  tradingMobileProgramFace && "max-xl:gap-1.5",
                   isCompact && isPack && "mt-1.5 gap-1",
                   isCompact && !isPack && "mt-2 gap-1"
                 )}
@@ -747,6 +746,7 @@ export function PlanOfferCard({
                   {busy ? "Loading…" : actionLabel ?? offer.openLabel}
                 </button>
                 ) : null}
+              </div>
               </div>
             </div>
           </div>

@@ -1026,7 +1026,7 @@ def create_checkout_session_view(request):
     def _session_create_guest(pm_types: list[str]):
       return stripe.checkout.Session.create(
         mode=guest_session_mode(metadata),
-        payment_method_types=pm_types,
+        allowed_payment_method_types=pm_types,
         line_items=line_items,
         success_url=f"{frontend_base}/checkout/success?session_id={{CHECKOUT_SESSION_ID}}",
         cancel_url=f"{frontend_base}/programs",
@@ -1134,7 +1134,7 @@ def create_checkout_session_view(request):
         return stripe.checkout.Session.create(
           mode="payment",
           customer_email=checkout_email,
-          payment_method_types=pm_types,
+          allowed_payment_method_types=pm_types,
           line_items=build_checkout_line_items_for_cart(cart_items, currency=checkout_currency),
           success_url=f"{frontend_base}/checkout/success?session_id={{CHECKOUT_SESSION_ID}}",
           cancel_url=f"{frontend_base}/login",
@@ -1247,7 +1247,7 @@ def create_checkout_session_view(request):
       return stripe.checkout.Session.create(
         mode=checkout_session_mode(plan_raw),
         customer_email=checkout_email,
-        payment_method_types=pm_types,
+        allowed_payment_method_types=pm_types,
         line_items=build_checkout_line_items(
           plan_raw=plan_raw,
           product_name=product_name,
@@ -1409,7 +1409,7 @@ def create_checkout_session_view(request):
     return stripe.checkout.Session.create(
       mode=checkout_session_mode(plan_payload),
       customer_email=checkout_email,
-      payment_method_types=pm_types,
+      allowed_payment_method_types=pm_types,
       line_items=build_checkout_line_items(
         plan_raw=plan_payload,
         product_name=product_name,

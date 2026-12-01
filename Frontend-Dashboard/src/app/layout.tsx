@@ -4,6 +4,7 @@ import RouteWarmup from "@/components/RouteWarmup";
 import ServiceWorkerRegister from "@/components/ServiceWorkerRegister";
 import { DeferredCookieConsent } from "@/components/DeferredCookieConsent";
 import { DeferredGtm } from "@/components/DeferredGtm";
+import { DeferredGrin } from "@/components/DeferredGrin";
 import { DeferredGlobalsCss } from "@/components/DeferredGlobalsCss";
 import { DesktopBandStyles } from "@/components/DesktopBandStyles";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -96,6 +97,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <DeferredGlobalsCss />
         <DesktopBandStyles />
         <DeferredGtm />
+        <DeferredGrin />
         <Providers>
           <ServiceWorkerRegister />
           <RouteWarmup />

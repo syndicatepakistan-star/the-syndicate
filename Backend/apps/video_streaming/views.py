@@ -628,7 +628,7 @@ class StreamPlaylistCheckoutSessionView(APIView):
         def _session_create(pm_types: list[str], metadata: dict):
             return stripe.checkout.Session.create(
                 mode="payment",
-                payment_method_types=pm_types,
+                allowed_payment_method_types=pm_types,
                 customer_email=request.user.email or None,
                 line_items=[
                     {

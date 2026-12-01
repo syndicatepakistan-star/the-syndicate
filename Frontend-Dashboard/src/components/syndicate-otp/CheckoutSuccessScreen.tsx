@@ -295,10 +295,12 @@ export default function CheckoutSuccessScreen({
               quantity: 1,
             }))
             .filter((it) => it.item_name);
+          const paidAmount = toNumber(data.amount_paid);
+          const paidCurrency = typeof data.currency === "string" ? data.currency : "usd";
           trackPurchase({
             transaction_id: sessionId,
-            currency: typeof data.currency === "string" ? data.currency : "usd",
-            value: toNumber(data.amount_paid) ?? undefined,
+            currency: paidCurrency,
+            value: paidAmount ?? undefined,
             items: items.length
               ? items.map((it) => ({
                   ...it,
@@ -315,13 +317,28 @@ export default function CheckoutSuccessScreen({
                       data.selected_plan.trim().toLowerCase() === "bundle"
                         ? "Money Mastery Bundle"
                         : "Syndicate purchase",
-                    price: toNumber(data.amount_paid) ?? undefined,
+                    price: paidAmount ?? undefined,
                     quantity: 1,
                   },
                 ],
           });
           // Cached-auth path redirects fast — wait briefly so GTM can load, or stash for dashboard flush.
           await waitForGtmReady(2500);
+
+          // GRIN browser conversion claim (backend signed order.paid verifies later).
+          if (paidAmount != null && paidAmount > 0) {
+            try {
+              const { trackGrinConversion } = await import("@/lib/grinAffiliate");
+              await trackGrinConversion({
+                total: paidAmount,
+                currency: paidCurrency,
+                orderId: sessionId,
+                customerId: (data.user?.email || data.email || "").trim() || undefined,
+              });
+            } catch {
+              /* GRIN optional */
+            }
+          }
         } catch {
           /* GTM optional */
         }

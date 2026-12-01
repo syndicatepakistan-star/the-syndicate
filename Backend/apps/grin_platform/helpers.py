@@ -66,12 +66,19 @@ def serialize_discount(row: GrinDiscount) -> dict[str, Any]:
   if status != row.status:
     GrinDiscount.objects.filter(pk=row.pk).update(status=status)
     row.status = status
+  raw_value = row.discount_value
+  try:
+    as_float = float(raw_value)
+    discount_value: int | float = int(as_float) if as_float.is_integer() else as_float
+  except (TypeError, ValueError):
+    discount_value = float(raw_value)
+  # Only required + commonly expected optional fields (OpenAPI additionalProperties: false).
   out: dict[str, Any] = {
     "id": row.id,
     "code": row.code,
     "status": status,
     "discount_type": row.discount_type,
-    "discount_value": float(row.discount_value),
+    "discount_value": discount_value,
   }
   if row.title:
     out["title"] = row.title

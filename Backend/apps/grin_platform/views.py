@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from django.db import IntegrityError, transaction
 from rest_framework import status
+from rest_framework.renderers import JSONRenderer
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -29,6 +30,8 @@ from .stripe_discounts import deactivate_stripe_promotion, sync_discount_to_stri
 class GrinPlatformAPIView(APIView):
   authentication_classes = [GrinApiKeyAuthentication]
   permission_classes = [IsGrinApiAuthenticated]
+  # Always JSON — GRIN rejects browsable HTML if Accept prefers text/html.
+  renderer_classes = [JSONRenderer]
 
 
 def _limit_cursor(request) -> tuple[int, str | None]:

@@ -79,6 +79,11 @@ function playlistProgramsReturnHref(pl: StreamPlaylistListItem): string {
   return programPlaylistDeepLink(pl.id);
 }
 
+/** Demo map keys checkout/vault plan ids (`agentic_ai_c01`), not stream slugs (`vault-agentic_ai_c01`). */
+function playlistDemoPlan(pl: StreamPlaylistListItem): string {
+  return (pl.vault_plan_slug || pl.slug || "").trim();
+}
+
 const PROGRAM_CARD_BACKGROUNDS: readonly string[] = [
   "from-amber-600/85 via-orange-900/50 to-black",
   "from-rose-600/85 via-red-950/55 to-black",
@@ -800,16 +805,16 @@ export function PlaylistCardsSection({
               ) : (
                 <div className={PROGRAM_CARD_STATS_SLOT} aria-hidden />
               )}
-              {hasPublicDemo(pl.slug) ? (
+              {hasPublicDemo(playlistDemoPlan(pl)) ? (
                 <div className={cn("mt-auto shrink-0", PROGRAM_CARD_MOBILE_ACTIONS_FACE)}>
-                  <PackDemoWatchButton plan={pl.slug} compact />
+                  <PackDemoWatchButton plan={playlistDemoPlan(pl)} compact />
                 </div>
               ) : null}
               <div
                 className={cn(
                   "grid grid-cols-2 gap-1.5 sm:gap-2",
                   PROGRAM_CARD_MOBILE_ACTIONS_FACE,
-                  hasPublicDemo(pl.slug) ? "mt-1" : "mt-auto",
+                  hasPublicDemo(playlistDemoPlan(pl)) ? "mt-1" : "mt-auto",
                 )}
               >
                 <button

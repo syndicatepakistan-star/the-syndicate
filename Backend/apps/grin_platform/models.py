@@ -90,7 +90,7 @@ class GrinGiftOrder(models.Model):
     max_length=16, choices=FinancialStatus.choices, default=FinancialStatus.PAID
   )
   fulfillment_status = models.CharField(
-    max_length=16, choices=FulfillmentStatus.choices, default=FulfillmentStatus.PENDING
+    max_length=32, choices=FulfillmentStatus.choices, default=FulfillmentStatus.PENDING
   )
   customer_email = models.EmailField(blank=True, default="")
   customer_first_name = models.CharField(max_length=120, blank=True, default="")

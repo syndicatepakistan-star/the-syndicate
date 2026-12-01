@@ -10,8 +10,6 @@ from django.conf import settings
 from django.db import transaction
 from django.utils import timezone
 
-from apps.portal.admin_grants import grant_access_by_email
-
 from .catalog import find_product_by_variant, plan_slug_from_product, playlist_id_from_product
 from .models import GrinFulfillment, GrinGiftOrder, _new_line_id
 
@@ -139,6 +137,8 @@ def fulfill_digital_gift(order: GrinGiftOrder) -> dict[str, Any]:
   grant_result: dict[str, Any] = {"plans": plan_slugs, "playlists": playlist_ids}
   if plan_slugs or playlist_ids:
     try:
+      from apps.portal.admin_grants import grant_access_by_email
+
       grant_result = grant_access_by_email(
         order.customer_email,
         plan_slugs=plan_slugs,

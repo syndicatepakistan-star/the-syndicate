@@ -111,7 +111,7 @@ class Migration(migrations.Migration):
                             ("fulfilled", "Fulfilled"),
                         ],
                         default="pending",
-                        max_length=16,
+                        max_length=32,
                     ),
                 ),
                 ("customer_email", models.EmailField(blank=True, default="", max_length=254)),

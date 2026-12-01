@@ -16,6 +16,7 @@ import hmac
 import json
 import logging
 import uuid
+from datetime import datetime, timezone
 from typing import Any
 
 import requests
@@ -36,6 +37,24 @@ def _webhook_url() -> str:
   return (getattr(settings, "GRIN_WEBHOOK_URL", "") or "").strip() or DEFAULT_GRIN_WEBHOOK_URL
 
 
+def _store_id() -> str:
+  return (getattr(settings, "GRIN_STORE_ID", "") or "").strip()
+
+
+def _iso_timestamp() -> str:
+  return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _envelope(event: str, data: dict[str, Any] | None = None) -> dict[str, Any]:
+  """GRIN webhook envelope: event + store_id + ISO timestamp + data."""
+  return {
+    "event": event,
+    "store_id": _store_id(),
+    "timestamp": _iso_timestamp(),
+    "data": data if data is not None else {},
+  }
+
+
 def _sign_body(raw_body: bytes, secret: str) -> str:
   digest = hmac.new(secret.encode("utf-8"), raw_body, hashlib.sha256).hexdigest()
   return f"sha256={digest}"
@@ -54,7 +73,7 @@ def post_grin_event(
   if not grin_configured():
     return {"ok": False, "skipped": True, "error": "GRIN not configured"}
 
-  store_id = (getattr(settings, "GRIN_STORE_ID", "") or "").strip()
+  store_id = _store_id()
   secret = (getattr(settings, "GRIN_WEBHOOK_SECRET", "") or "").strip()
   eid = (event_id or "").strip() or str(uuid.uuid4())
   raw = json.dumps(payload, separators=(",", ":"), ensure_ascii=True).encode("utf-8")
@@ -95,13 +114,10 @@ def post_grin_event(
 
 
 def send_grin_ping(*, event_id: str | None = None) -> dict[str, Any]:
-  """
-  Signing self-test.
-  Body must include event envelope — raw {} fails schema after signature verifies.
-  """
+  """Signing self-test — envelope with empty data."""
   return post_grin_event(
     event="ping",
-    payload={"event": "ping", "data": {}},
+    payload=_envelope("ping", {}),
     event_id=event_id or f"ping:{uuid.uuid4()}",
   )
 
@@ -140,9 +156,8 @@ def send_grin_order_paid_tracking(
   if em:
     data["email"] = em
 
-  # Production webhook allows event names: order.paid, ping, etc. (not *.tracking).
   return post_grin_event(
     event="order.paid",
-    payload={"event": "order.paid", "data": data},
+    payload=_envelope("order.paid", data),
     event_id=event_id or f"order.paid:{oid}",
   )

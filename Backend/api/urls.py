@@ -34,6 +34,8 @@ urlpatterns = [
     path("auth/me/", portal_views.MeView.as_view()),
     path("portal/", include("apps.portal.urls")),
     path("portal/membership/", include("apps.membership.urls")),
+    # GRIN Custom Platform brand-hosted APIs (Bearer GRIN_API_KEY).
+    path("", include("apps.grin_platform.urls")),
     path("health/", views.health),
     path("mindset/status/", views.mindset_status),
     path("documents/upload/", views.upload_document),

@@ -294,6 +294,7 @@ INSTALLED_APPS.extend(
         'apps.video_streaming.apps.VideoStreamingConfig',
         'apps.quiz_funnel.apps.QuizFunnelConfig',
         'apps.support.apps.SupportConfig',
+        'apps.grin_platform.apps.GrinPlatformConfig',
     ]
 )
 
@@ -662,6 +663,10 @@ GRIN_WEBHOOK_URL = (
   (os.environ.get("GRIN_WEBHOOK_URL") or "").strip()
   or "https://evt.grin.ai/v1/webhooks/orders"
 )
+# Bearer token GRIN uses to call brand-hosted Custom Platform APIs
+# (/api/products, /api/discounts, /api/orders, /api/collections).
+# Paste this same value into GRIN → Custom API keys when connecting.
+GRIN_API_KEY = (os.environ.get("GRIN_API_KEY") or "").strip()
 
 # --- Klaviyo (Syn Diagnosis quiz emails only) ---
 # Private API key: Klaviyo → Settings → API keys → Create Private API Key

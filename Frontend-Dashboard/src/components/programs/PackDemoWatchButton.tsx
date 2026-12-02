@@ -89,6 +89,50 @@ export function PackDemoWatchButton({
     }
   }, []);
 
+  /**
+   * Warm the CDN/TLS path before the modal <video> issues Range requests.
+   * First in-page plays often hit ERR_CONNECTION_RESET on cdn.the-syndicate.com;
+   * opening the same URL in a new tab "fixes" it by completing that handshake.
+   * Uses a disposable <video> so we don't depend on CDN CORS for fetch().
+   */
+  const warmDemoUrl = useCallback(async (url: string) => {
+    await new Promise<void>((resolve) => {
+      const probe = document.createElement("video");
+      probe.preload = "auto";
+      probe.muted = true;
+      probe.playsInline = true;
+      let settled = false;
+      const done = () => {
+        if (settled) return;
+        settled = true;
+        probe.removeAttribute("src");
+        try {
+          probe.load();
+        } catch {
+          // ignore
+        }
+        resolve();
+      };
+      probe.addEventListener("loadeddata", done, { once: true });
+      probe.addEventListener("error", done, { once: true });
+      window.setTimeout(done, 1800);
+      probe.src = url;
+    });
+  }, []);
+
+  const attachMp4 = useCallback((el: HTMLVideoElement, url: string) => {
+    if (el.getAttribute("src") !== url) {
+      el.src = url;
+    }
+    el.load();
+    const playAttempt = el.play();
+    if (playAttempt && typeof playAttempt.catch === "function") {
+      playAttempt.catch(() => {
+        // Autoplay may be blocked until user presses play — ignore.
+      });
+    }
+  }, []);
+
   /** Attach media once the portal <video> exists (avoids blank player from null ref). */
   const bindVideoEl = useCallback(
     (el: HTMLVideoElement | null) => {
@@ -99,7 +143,11 @@ export function PackDemoWatchButton({
       setLoadError(false);
 
       if (!isHlsDemoUrl(demoUrl)) {
-        // MP4: native src on the element is enough (also set in JSX).
+        void (async () => {
+          await warmDemoUrl(demoUrl);
+          if (videoRef.current !== el) return;
+          attachMp4(el, demoUrl);
+        })();
         return;
       }
 
@@ -128,7 +176,7 @@ export function PackDemoWatchButton({
         })
         .catch(() => setLoadError(true));
     },
-    [demoUrl, destroyHls, open],
+    [attachMp4, demoUrl, destroyHls, open, warmDemoUrl],
   );
 
   useEffect(() => () => destroyHls(), [destroyHls]);
@@ -136,8 +184,32 @@ export function PackDemoWatchButton({
   const onOpen = useCallback(() => {
     if (!demoUrl) return;
     setLoadError(false);
+    // Kick CDN warm in parallel with opening the modal.
+    if (!isHlsDemoUrl(demoUrl)) void warmDemoUrl(demoUrl);
     setOpen(true);
-  }, [demoUrl]);
+  }, [demoUrl, warmDemoUrl]);
+
+  const onVideoError = useCallback(() => {
+    const el = videoRef.current;
+    if (!el || !demoUrl || isHlsDemoUrl(demoUrl)) {
+      setLoadError(true);
+      return;
+    }
+    // One automatic retry after a short pause (covers first-hit connection resets).
+    const retries = Number(el.dataset.demoRetries || "0");
+    if (retries >= 1) {
+      setLoadError(true);
+      return;
+    }
+    el.dataset.demoRetries = String(retries + 1);
+    window.setTimeout(() => {
+      if (videoRef.current !== el) return;
+      void warmDemoUrl(demoUrl).finally(() => {
+        if (videoRef.current !== el) return;
+        attachMp4(el, demoUrl);
+      });
+    }, 400);
+  }, [attachMp4, demoUrl, warmDemoUrl]);
 
   if (!demoUrl && hideWhenMissing) return null;
 
@@ -205,11 +277,10 @@ export function PackDemoWatchButton({
                     key={demoUrl}
                     controls
                     playsInline
-                    preload="metadata"
-                    // MP4: set src in JSX so the portal never mounts with an empty player.
-                    src={hlsDemo ? undefined : demoUrl}
+                    preload="auto"
+                    // MP4 src attached after CDN warm in bindVideoEl (avoids first-hit resets).
                     className="h-full w-full"
-                    onError={() => setLoadError(true)}
+                    onError={onVideoError}
                   />
                   {loadError ? (
                     <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-black/85 px-4 text-center">

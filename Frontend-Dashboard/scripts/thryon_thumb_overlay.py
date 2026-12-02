@@ -32,45 +32,31 @@ NEON = [
     (255, 200, 50),  # gold
 ]
 
-# Display title → pack filename (How To Go Viral catalog uses lowercase "to")
+# Attached batch: remaining AI Content + Agentic modules
 AI_CONTENT = [
-    ("Guide to Faceless Youtube", "Guide to Faceless Youtube.jpg"),
-    ("Understanding Youtube Policy", "Understanding Youtube Policy.jpg"),
-    ("Step by Step Youtube Automation", "Step by Step Youtube Automation.jpg"),
-    ("Faceless Youtube Content", "Faceless Youtube Content.jpg"),
-    ("Viral AI Movie Videos", "Viral AI Movie Videos.jpg"),
-    ("Viral 3D Animated Videos", "Viral 3D Animated Videos.jpg"),
-    ("Create AI Influencer", "Create AI Influencer.jpg"),
-    ("Viral AI Documentary Videos", "Viral AI Documentary Videos.jpg"),
-    ("Viral Prehistoric Videos", "Viral Prehistoric Videos.jpg"),
-    ("Viral AI 3D Documentary Videos", "Viral AI 3D Documentary Videos.jpg"),
-    ("Viral Physics Videos", "Viral Physics Videos.jpg"),
-    ("How To Go Viral", "How to go Viral.jpg"),
-    ("The Youtube Algorithm", "The Youtube Algorithm.jpg"),
-    ("AI Youtube Scripts", "AI Youtube Scripts.jpg"),
-    ("Faceless Finance Content", "Faceless Finance Content.jpg"),
-    ("Viral Life Advice Videos", "Viral Life Advice Videos.jpg"),
-    ("Viral Inspirational Videos", "Viral Inspirational Videos.jpg"),
-    ("Clone Any Content", "Clone Any Content.jpg"),
+    ("Viral 3D FERN Videos", "Viral 3D FERN Videos.jpg"),
+    ("Viral Philosophy Videos", "Viral Philosophy Videos.jpg"),
+    ("AI Motion Graphics", "AI Motion Graphics.jpg"),
+    ("Banned Youtube Niches", "Banned Youtube Niches.jpg"),
+    ("Creating Bulk Shorts", "Creating Bulk Shorts.jpg"),
+    ("50 Faceless Niches", "50 Faceless Niches.jpg"),
+    ("High RPM Finance Videos", "High RPM Finance Videos.jpg"),
+    ("New Shorts Niche", "New Shorts Niche.jpg"),
+    ("AI Workflow for Youtube", "AI Workflow for Youtube.jpg"),
+    ("Viral Stickman Videos", "Viral Stickman Videos.jpg"),
+    ("Viral Geography Videos", "Viral Geography Videos.jpg"),
 ]
 
 AGENTIC = [
-    ("N8N Whatsapp Agent", "N8N Whatsapp Agent.jpg"),
-    ("Hidden Claude Code Skills", "Hidden Claude Code Skills.jpg"),
-    ("$50k+ App Ideas", "50k-App-Ideas.jpg"),
-    ("Claude and N8N Comparison", "Claude and N8N Comparison.jpg"),
-    ("Claude Memory Change", "Claude Memory Change.jpg"),
-    ("N8N Web Scraping", "N8N Web Scraping.jpg"),
-    ("Antigravity Complete Course", "Antigravity Complete Course.jpg"),
-    ("Claude Code Advanced Course", "Claude Code Advanced Course.jpg"),
-    ("Claude Website Hacks", "Claude Website Hacks.jpg"),
-    ("Fixing Claude Context", "Fixing Claude Context.jpg"),
-    ("Build a Rag Agent", "Build a Rag Agent.jpg"),
-    ("Youtube Automations", "Youtube Automations.jpg"),
-    ("N8N Blogging Automation", "N8N Blogging Automation.jpg"),
-    ("N8N MCP Servers", "N8N MCP Servers.jpg"),
-    ("Gmail Automation", "Gmail Automation.jpg"),
-    ("Agentic Workflow for Businesses", "Agentic Workflow for Businesses.jpg"),
+    ("N8N Alternatives", "N8N Alternatives.jpg"),
+    ("Claude Marketing", "Claude-Marketing.jpg"),
+    ("27 Claude Tips", "27 Claude Tips.jpg"),
+    ("N8N Blog Writing Agent", "N8N Blog Writing Agent.jpg"),
+    ("Vibe Coding Masterclass", "Vibe Coding Masterclass.jpg"),
+    ("37 N8N Tips", "37 N8N Tips.jpg"),
+    ("Automated Facless Shorts", "Automated Facless Shorts.jpg"),
+    ("Claude Cowork Automations", "Claude Cowork Automations.jpg"),
+    ("Build and Sell with Claude", "Build and Sell with Claude.jpg"),
 ]
 
 
@@ -216,11 +202,18 @@ def main():
     BLANK_DIR.mkdir(parents=True, exist_ok=True)
     COMPOSED_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Agentic pack only for this run (AI Content already done)
-    ok, missing_blank = run_pack(AGENTIC, "1", OUT_AG, seed_base=3400)
+    ok_ai, miss_ai = run_pack(AI_CONTENT, "0", OUT_AI, seed_base=5200)
+    ok_ag, miss_ag = run_pack(AGENTIC, "1", OUT_AG, seed_base=6200)
 
-    print(f"composed={ok} missing_blanks={len(missing_blank)}")
-    for m in missing_blank:
+    # Keep legacy spaced Claude Marketing path in sync with hyphenated catalog file
+    hyphen = OUT_AG / "Claude-Marketing.jpg"
+    spaced = OUT_AG / "Claude Marketing.jpg"
+    if hyphen.exists():
+        spaced.write_bytes(hyphen.read_bytes())
+        print("OK Claude Marketing.jpg (mirror)")
+
+    print(f"composed={ok_ai + ok_ag} missing_blanks={len(miss_ai) + len(miss_ag)}")
+    for m in miss_ai + miss_ag:
         print("MISSING_BLANK", m)
 
 

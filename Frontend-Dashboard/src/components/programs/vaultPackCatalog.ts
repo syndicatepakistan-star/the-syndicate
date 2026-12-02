@@ -98,7 +98,8 @@ const AGENTIC_ROWS: VaultCourseRow[] = [
   ["Fixing Claude Context", "Fixing Claude Context.jpg"],
   ["27 Claude Tips", "27 Claude Tips.jpg"],
   ["Automated Facless Shorts", "Automated Facless Shorts.jpg"],
-  ["Claude Marketing", "Claude Marketing.jpg"],
+  // Hyphenated filename busts CF-cached /_next/image 400s from the old spaced path.
+  ["Claude Marketing", "Claude-Marketing.jpg"],
   ["Build a Rag Agent", "Build a Rag Agent.jpg"],
   ["Youtube Automations", "Youtube Automations.jpg"],
   ["N8N Blogging Automation", "N8N Blogging Automation.jpg"],

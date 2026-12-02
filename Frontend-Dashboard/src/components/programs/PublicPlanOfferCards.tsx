@@ -469,13 +469,15 @@ function PublicPlanOfferCardsInner({
           void openUnlocked(offer);
           return;
         }
-        await ensureUnlockReady();
+        // Activate cart chrome first so the bucket panel is visible after add.
+        ensureUnlockReady();
         if (!isUnlockCartEligible(offer)) {
           void joinOfferDirect(offer);
           return;
         }
         const added = unlockCart.addItem(offer);
         if (added) {
+          unlockCart.setPanelExpanded(true);
           void lazyToastSuccess(`Added to unlock bucket — ${offer.title}`, { duration: 2800 });
         } else {
           void lazyToast(`Already in unlock bucket — ${offer.title}`, { duration: 2200 });

@@ -83,7 +83,8 @@ const AGENTIC_ROWS: VaultCourseRow[] = [
   ["N8N Blog Writing Agent", "N8N Blog Writing Agent.jpg"],
   ["N8N Whatsapp Agent", "N8N Whatsapp Agent.jpg"],
   ["Hidden Claude Code Skills", "Hidden Claude Code Skills.jpg"],
-  ["$50k+ App Ideas", "$50k+ App Ideas.jpg"],
+  // Filename must stay URL-safe — `$`/`+` make `/_next/image` return 400.
+  ["$50k+ App Ideas", "50k-App-Ideas.jpg"],
   ["Claude and N8N Comparison", "Claude and N8N Comparison.jpg"],
   ["Claude Memory Change", "Claude Memory Change.jpg"],
   ["Claude Cowork Automations", "Claude Cowork Automations.jpg"],

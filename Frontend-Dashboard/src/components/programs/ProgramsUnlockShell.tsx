@@ -74,14 +74,12 @@ function ProgramsUnlockShellHost({ children }: { children: ReactNode }) {
 }
 
 /**
- * Keep UnlockCartProvider off the first paint graph until unlock is needed.
- * Browse cards use EMPTY_UNLOCK_CART stubs until then (no throw).
+ * Always mount UnlockCartProvider so the first Unlock tap can add to the bucket.
+ * Gating the provider behind unlockReady remounted the whole /programs tree,
+ * wiped open vault modals, and left addItem on an EMPTY stub (required a 2nd click).
+ * Cart/toast chrome still waits on unlockReady inside ProgramsUnlockShellHost.
  */
 function UnlockCartGate({ children }: { children: ReactNode }) {
-  const { unlockReady } = useUnlockActivation();
-  if (!unlockReady) {
-    return <>{children}</>;
-  }
   return (
     <UnlockCartProvider>
       <ProgramsUnlockShellHost>{children}</ProgramsUnlockShellHost>

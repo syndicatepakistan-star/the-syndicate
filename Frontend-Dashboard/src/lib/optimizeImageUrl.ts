@@ -74,6 +74,8 @@ function isNextOptimizableStatic(src: string): boolean {
  */
 export function nextOptimizedImageUrl(src: string, width: number, quality = 70): string {
   if (!isNextOptimizableStatic(src)) return src;
+  // Next image optimizer returns 400 for local paths containing `$` or `+`.
+  if (/[\$+]/.test(src)) return src;
   const w = NEXT_IMAGE_WIDTHS.find((candidate) => candidate >= width) ?? 1200;
   const q = clampNextImageQuality(quality);
   return `/_next/image?url=${encodeURIComponent(src)}&w=${w}&q=${q}`;
@@ -87,6 +89,7 @@ export function nextOptimizedImageSrcSet(
   maxWidth = 1200,
 ): string | undefined {
   if (!isNextOptimizableStatic(src)) return undefined;
+  if (/[\$+]/.test(src)) return undefined;
   const q = clampNextImageQuality(quality);
   const widths = NEXT_IMAGE_WIDTHS.filter((w) => w <= maxWidth);
   const list = widths.length > 0 ? widths : [NEXT_IMAGE_WIDTHS[0]];

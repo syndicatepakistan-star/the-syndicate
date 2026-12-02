@@ -36,7 +36,7 @@ NEON = [
 AGENTIC = [
     ("N8N Whatsapp Agent", "N8N Whatsapp Agent.jpg"),
     ("Hidden Claude Code Skills", "Hidden Claude Code Skills.jpg"),
-    ("$50k+ App Ideas", "$50k+ App Ideas.jpg"),
+    ("$50k+ App Ideas", "50k-App-Ideas.jpg"),
     ("Claude and N8N Comparison", "Claude and N8N Comparison.jpg"),
     ("Claude Memory Change", "Claude Memory Change.jpg"),
     ("N8N Web Scraping", "N8N Web Scraping.jpg"),

@@ -19,8 +19,6 @@ import { VAULT_SUB_COURSE_NEON_ACCENTS } from "@/components/programs/vaultSubCou
 export { VAULT_SUB_COURSE_NEON_ACCENTS };
 
 const PACKS_BASE = "/assets/programs/packs courses";
-/** Bump when pack module thumbnails are replaced in place (same filename). */
-const PACK_THUMB_VERSION = "20260302c";
 
 type VaultCourseRow = {
   title: string;
@@ -30,8 +28,12 @@ type VaultCourseRow = {
   comparePrice: number;
 };
 
+/**
+ * Plain path (spaces allowed). Do NOT pre-encode or append ?v= —
+ * `nextOptimizedImageUrl` encodes once for `/_next/image`; query strings cause HTTP 400.
+ */
 function packThumb(folder: string, filename: string): string {
-  return `${PACKS_BASE}/${encodeURIComponent(folder)}/${encodeURIComponent(filename)}?v=${PACK_THUMB_VERSION}`;
+  return `${PACKS_BASE}/${folder}/${filename}`;
 }
 
 function slugIndex(prefix: string, index: number): CheckoutOfferKey {

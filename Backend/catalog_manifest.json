@@ -179,7 +179,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c01",
     "parent_slug": "agentic_ai",
-    "title": "Build a Blog Writing Agent With N8N",
+    "title": "N8N Blog Writing Agent",
     "playlist_id": 304,
     "r2_hint": ""
   },
@@ -187,7 +187,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c02",
     "parent_slug": "agentic_ai",
-    "title": "Build a WhatsApp Agent with n8n",
+    "title": "N8N Whatsapp Agent",
     "playlist_id": 305,
     "r2_hint": ""
   },
@@ -195,7 +195,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c03",
     "parent_slug": "agentic_ai",
-    "title": "Build Apps With secret Claude Code Skill",
+    "title": "Hidden Claude Code Skills",
     "playlist_id": 306,
     "r2_hint": ""
   },
@@ -203,7 +203,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c04",
     "parent_slug": "agentic_ai",
-    "title": "Claude Code + Consensus for INSANE $50k+ App Ideas",
+    "title": "$50k+ App Ideas",
     "playlist_id": 307,
     "r2_hint": ""
   },
@@ -211,7 +211,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c05",
     "parent_slug": "agentic_ai",
-    "title": "Is Claude Code Better than n8n",
+    "title": "Claude and N8N Comparison",
     "playlist_id": 308,
     "r2_hint": ""
   },
@@ -219,7 +219,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c06",
     "parent_slug": "agentic_ai",
-    "title": "Claude Code Memory Change",
+    "title": "Claude Memory Change",
     "playlist_id": 309,
     "r2_hint": ""
   },
@@ -235,7 +235,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c08",
     "parent_slug": "agentic_ai",
-    "title": "Scrap Any Website with N8N",
+    "title": "N8N Web Scraping",
     "playlist_id": 311,
     "r2_hint": ""
   },
@@ -243,7 +243,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c09",
     "parent_slug": "agentic_ai",
-    "title": "Set up Google Credentials in n8n",
+    "title": "Google Credentials Setup",
     "playlist_id": 312,
     "r2_hint": ""
   },
@@ -251,7 +251,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c10",
     "parent_slug": "agentic_ai",
-    "title": "Google Antigravity FULL COURSE 2 HOURS",
+    "title": "Antigravity Complete Course",
     "playlist_id": 313,
     "r2_hint": ""
   },
@@ -259,7 +259,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c11",
     "parent_slug": "agentic_ai",
-    "title": "n8n Tutorial 37 Tips and Tricks (n8n Masterclass)",
+    "title": "37 N8N Tips",
     "playlist_id": 314,
     "r2_hint": ""
   },
@@ -267,7 +267,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c12",
     "parent_slug": "agentic_ai",
-    "title": "CLAUDE CODE ADVANCED COURSE — 3 HOURS",
+    "title": "Claude Code Advanced Course",
     "playlist_id": 315,
     "r2_hint": ""
   },
@@ -275,7 +275,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c13",
     "parent_slug": "agentic_ai",
-    "title": "CLAUDE CODE FULL COURSE 4 HOURS — Build & Sell (2026)",
+    "title": "Build and Sell with Claude",
     "playlist_id": 316,
     "r2_hint": ""
   },
@@ -283,7 +283,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c14",
     "parent_slug": "agentic_ai",
-    "title": "4 Claude Code Hacks To Make Any Website Look Pro",
+    "title": "Claude Website Hacks",
     "playlist_id": 317,
     "r2_hint": ""
   },
@@ -291,7 +291,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c15",
     "parent_slug": "agentic_ai",
-    "title": "12 Ways to Fix Context in Claude Code",
+    "title": "Fixing Claude Context",
     "playlist_id": 318,
     "r2_hint": ""
   },
@@ -299,7 +299,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c16",
     "parent_slug": "agentic_ai",
-    "title": "27 Claude Code TIPS",
+    "title": "27 Claude Tips",
     "playlist_id": 319,
     "r2_hint": ""
   },
@@ -307,7 +307,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c17",
     "parent_slug": "agentic_ai",
-    "title": "Automated Faceless Shorts with AI",
+    "title": "Automated Facless Shorts",
     "playlist_id": 320,
     "r2_hint": ""
   },
@@ -315,7 +315,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c18",
     "parent_slug": "agentic_ai",
-    "title": "Claude Cowork Marketing",
+    "title": "Claude Marketing",
     "playlist_id": 321,
     "r2_hint": ""
   },
@@ -323,7 +323,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c19",
     "parent_slug": "agentic_ai",
-    "title": "From Zero to RAG Agent",
+    "title": "Build a Rag Agent",
     "playlist_id": 322,
     "r2_hint": ""
   },
@@ -331,7 +331,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c20",
     "parent_slug": "agentic_ai",
-    "title": "Insane Youtube Automations",
+    "title": "Youtube Automations",
     "playlist_id": 323,
     "r2_hint": ""
   },
@@ -339,7 +339,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c21",
     "parent_slug": "agentic_ai",
-    "title": "n8n Blogging Automation: Generate SEO Blogs in Minutes",
+    "title": "N8N Blogging Automation",
     "playlist_id": 324,
     "r2_hint": ""
   },
@@ -347,7 +347,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c22",
     "parent_slug": "agentic_ai",
-    "title": "n8n Tutorial Build ANYTHING with MCP Servers in n8n (Beginner to Pro)",
+    "title": "N8N MCP Servers",
     "playlist_id": 325,
     "r2_hint": ""
   },
@@ -355,7 +355,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c23",
     "parent_slug": "agentic_ai",
-    "title": "Never label gmail emails again",
+    "title": "Gmail Automation",
     "playlist_id": 326,
     "r2_hint": ""
   },
@@ -363,7 +363,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c24",
     "parent_slug": "agentic_ai",
-    "title": "Alternatives to N8N in 2026",
+    "title": "N8N Alternatives",
     "playlist_id": 327,
     "r2_hint": ""
   },
@@ -371,7 +371,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "agentic_ai_c25",
     "parent_slug": "agentic_ai",
-    "title": "VIBE CODING FULL COURSE: Gemini 3.1 + Antigravity",
+    "title": "Vibe Coding Masterclass",
     "playlist_id": 328,
     "r2_hint": ""
   },
@@ -387,7 +387,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c01",
     "parent_slug": "ai_content_automation",
-    "title": "Beginners Guide to Faceless YouTube in 2026 (3 hours)",
+    "title": "Guide to Faceless Youtube",
     "playlist_id": 330,
     "r2_hint": ""
   },
@@ -395,7 +395,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c02",
     "parent_slug": "ai_content_automation",
-    "title": "New YouTube Policy ENDS These Faceless YouTube Channels",
+    "title": "Understanding Youtube Policy",
     "playlist_id": 331,
     "r2_hint": ""
   },
@@ -403,7 +403,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c03",
     "parent_slug": "ai_content_automation",
-    "title": "Start YouTube Automation in 2026 (Step By Step) NO FACE",
+    "title": "Step by Step Youtube Automation",
     "playlist_id": 332,
     "r2_hint": ""
   },
@@ -411,7 +411,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c04",
     "parent_slug": "ai_content_automation",
-    "title": "Build Faceless YouTube Channels Using Just ONE AI Tool (Genspark AI)",
+    "title": "Faceless Youtube Content",
     "playlist_id": 333,
     "r2_hint": ""
   },
@@ -419,7 +419,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c05",
     "parent_slug": "ai_content_automation",
-    "title": "Build a VIRAL AI Movie Channel Using Only AI Tools",
+    "title": "Viral AI Movie Videos",
     "playlist_id": 334,
     "r2_hint": ""
   },
@@ -427,7 +427,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c06",
     "parent_slug": "ai_content_automation",
-    "title": "Create Viral High RPM Finance Videos Using AI (Full Blueprint)",
+    "title": "High RPM Finance Videos",
     "playlist_id": 335,
     "r2_hint": ""
   },
@@ -435,7 +435,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c07",
     "parent_slug": "ai_content_automation",
-    "title": "Make VIRAL 3D Animated Videos Using FREE AI Tools (FULL COURSE)",
+    "title": "Viral 3D Animated Videos",
     "playlist_id": 336,
     "r2_hint": ""
   },
@@ -443,7 +443,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c08",
     "parent_slug": "ai_content_automation",
-    "title": "Build a Viral AI Influencer (AI Instagram Models)",
+    "title": "Create AI Influencer",
     "playlist_id": 337,
     "r2_hint": ""
   },
@@ -451,7 +451,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c09",
     "parent_slug": "ai_content_automation",
-    "title": "Make a VIRAL AI Documentary Channel Using FREE Tools (FULL COURSE)",
+    "title": "Viral AI Documentary Videos",
     "playlist_id": 338,
     "r2_hint": ""
   },
@@ -459,7 +459,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c10",
     "parent_slug": "ai_content_automation",
-    "title": "Build a VIRAL Philosophy Channel Using FREE AI Tools (FULL COURSE)",
+    "title": "Viral Philosophy Videos",
     "playlist_id": 339,
     "r2_hint": ""
   },
@@ -467,7 +467,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c11",
     "parent_slug": "ai_content_automation",
-    "title": "Use AI to Build a VIRAL Prehistoric Faceless Channel (Full Course)",
+    "title": "Viral Prehistoric Videos",
     "playlist_id": 340,
     "r2_hint": ""
   },
@@ -475,7 +475,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c12",
     "parent_slug": "ai_content_automation",
-    "title": "Clone a VIRAL 3D Documentary Channel Using AI (Full Course)",
+    "title": "Viral AI 3D Documentary Videos",
     "playlist_id": 341,
     "r2_hint": ""
   },
@@ -483,7 +483,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c13",
     "parent_slug": "ai_content_automation",
-    "title": "Make VIRAL Geography Shorts Using Only AI (FULL GUIDE)",
+    "title": "Viral Geography Videos",
     "playlist_id": 342,
     "r2_hint": ""
   },
@@ -491,7 +491,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c14",
     "parent_slug": "ai_content_automation",
-    "title": "Build a Viral Universe Documentary Channel Using Only AI (Step by Step!)",
+    "title": "Viral Physics Videos",
     "playlist_id": 343,
     "r2_hint": ""
   },
@@ -499,7 +499,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c15",
     "parent_slug": "ai_content_automation",
-    "title": "ACTUALLY Go Viral",
+    "title": "How to go Viral",
     "playlist_id": 344,
     "r2_hint": ""
   },
@@ -507,7 +507,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c16",
     "parent_slug": "ai_content_automation",
-    "title": "50 Easy Faceless Niches",
+    "title": "50 Faceless Niches",
     "playlist_id": 345,
     "r2_hint": ""
   },
@@ -515,7 +515,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c17",
     "parent_slug": "ai_content_automation",
-    "title": "Create 1,000 YouTube Shorts Using FREE AI - Free Auto Shorts in Bulk",
+    "title": "Creating Bulk Shorts",
     "playlist_id": 346,
     "r2_hint": ""
   },
@@ -523,7 +523,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c18",
     "parent_slug": "ai_content_automation",
-    "title": "Crack The NEW Algorithm",
+    "title": "The Youtube Algorithm",
     "playlist_id": 347,
     "r2_hint": ""
   },
@@ -531,7 +531,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c19",
     "parent_slug": "ai_content_automation",
-    "title": "These Faceless YouTube Niches Are Now BANNED",
+    "title": "Banned Youtube Niches",
     "playlist_id": 348,
     "r2_hint": ""
   },
@@ -539,7 +539,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c20",
     "parent_slug": "ai_content_automation",
-    "title": "Write Faceless YouTube Scripts That Get 100s Of Millions Of Views",
+    "title": "AI Youtube Scripts",
     "playlist_id": 349,
     "r2_hint": ""
   },
@@ -547,7 +547,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c21",
     "parent_slug": "ai_content_automation",
-    "title": "The Smart Way to Build a Faceless Finance Channel",
+    "title": "Faceless Finance Content",
     "playlist_id": 350,
     "r2_hint": ""
   },
@@ -555,7 +555,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c22",
     "parent_slug": "ai_content_automation",
-    "title": "New YouTube Shorts Niche That No One Is Doing Yet (And It's Exploding)",
+    "title": "New Shorts Niche",
     "playlist_id": 351,
     "r2_hint": ""
   },
@@ -563,7 +563,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c23",
     "parent_slug": "ai_content_automation",
-    "title": "Create Motion Graphics videos in MINUTES with AI",
+    "title": "AI Motion Graphics",
     "playlist_id": 352,
     "r2_hint": ""
   },
@@ -571,7 +571,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c24",
     "parent_slug": "ai_content_automation",
-    "title": "Viral Faceless Stickman POV",
+    "title": "Viral Stickman Videos",
     "playlist_id": 353,
     "r2_hint": ""
   },
@@ -579,7 +579,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c25",
     "parent_slug": "ai_content_automation",
-    "title": "The Secret NotebookLM Workflow Every YouTuber Needs!",
+    "title": "AI Workflow for Youtube",
     "playlist_id": 354,
     "r2_hint": ""
   },
@@ -587,7 +587,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c26",
     "parent_slug": "ai_content_automation",
-    "title": "Create viral 3D documentary videos using ai(FERN 3D STYLE)",
+    "title": "Viral 3D FERN Videos",
     "playlist_id": 355,
     "r2_hint": ""
   },
@@ -595,7 +595,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c27",
     "parent_slug": "ai_content_automation",
-    "title": "Make VIRAL Life Advice Videos Using Only FREE AI Tools",
+    "title": "Viral Life Advice Videos",
     "playlist_id": 356,
     "r2_hint": ""
   },
@@ -603,7 +603,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c28",
     "parent_slug": "ai_content_automation",
-    "title": "Create Viral inspirational finance Videos with Free AI Tools",
+    "title": "Viral Inspirational Videos",
     "playlist_id": 357,
     "r2_hint": ""
   },
@@ -611,7 +611,7 @@
     "kind": "vault_lesson",
     "catalog_slug": "ai_content_c29",
     "parent_slug": "ai_content_automation",
-    "title": "Clone ANY YouTube Channel With AI (NotebookLM Hack)",
+    "title": "Clone Any Content",
     "playlist_id": 358,
     "r2_hint": ""
   },

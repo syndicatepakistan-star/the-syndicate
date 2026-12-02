@@ -19,6 +19,8 @@ import { VAULT_SUB_COURSE_NEON_ACCENTS } from "@/components/programs/vaultSubCou
 export { VAULT_SUB_COURSE_NEON_ACCENTS };
 
 const PACKS_BASE = "/assets/programs/packs courses";
+/** Bump when pack module thumbnails are replaced in place (same filename). */
+const PACK_THUMB_VERSION = "20260302c";
 
 type VaultCourseRow = {
   title: string;
@@ -29,7 +31,7 @@ type VaultCourseRow = {
 };
 
 function packThumb(folder: string, filename: string): string {
-  return `${PACKS_BASE}/${encodeURIComponent(folder)}/${encodeURIComponent(filename)}`;
+  return `${PACKS_BASE}/${encodeURIComponent(folder)}/${encodeURIComponent(filename)}?v=${PACK_THUMB_VERSION}`;
 }
 
 function slugIndex(prefix: string, index: number): CheckoutOfferKey {
@@ -76,32 +78,32 @@ function mapVaultCourses(rows: VaultCourseRow[], packPlan: VaultPackKey): PlanOf
 }
 
 const AGENTIC_ROWS: VaultCourseRow[] = [
-  ["Build a Blog Writing Agent With N8N", "blog writing n8n.jpg"],
-  ["Build a WhatsApp Agent with n8n", "whatsapp agent.jpg"],
-  ["Build Apps With secret Claude Code Skill", "secret claude.jpg"],
-  ["Claude Code + Consensus for INSANE $50k+ App Ideas", "insane 50k.jpg"],
-  ["Is Claude Code Better than n8n", "claude better.jpg"],
-  ["Claude Code Memory Change", "claude memory.jpg"],
-  ["Claude Cowork Automations", "claude cowork.jpg"],
-  ["Scrap Any Website with N8N", "scrap website.jpg"],
-  ["Set up Google Credentials in n8n", "set up google credentials.jpg"],
-  ["Google Antigravity FULL COURSE 2 HOURS", "google antigravity.jpg"],
-  ["n8n Tutorial 37 Tips and Tricks (n8n Masterclass)", "n8n 37 tips.jpg"],
-  ["CLAUDE CODE ADVANCED COURSE — 3 HOURS", "claude advanced.jpg"],
-  ["CLAUDE CODE FULL COURSE 4 HOURS — Build & Sell (2026)", "claude full.jpg"],
-  ["4 Claude Code Hacks To Make Any Website Look Pro", "4 claude code hacks.jpg"],
-  ["12 Ways to Fix Context in Claude Code", "12 ways.jpg"],
-  ["27 Claude Code TIPS", "27 claude.jpg"],
-  ["Automated Faceless Shorts with AI", "faceless shorts ai.jpg"],
-  ["Claude Cowork Marketing", "claude marketing.jpg"],
-  ["From Zero to RAG Agent", "rag agent.jpg"],
-  ["Insane Youtube Automations", "insane youtube automation.jpg"],
-  ["n8n Blogging Automation: Generate SEO Blogs in Minutes", "n8n seo.jpg"],
-  ["n8n Tutorial Build ANYTHING with MCP Servers in n8n (Beginner to Pro)", "mcp server.jpg"],
-  ["Never label gmail emails again", "label gmail.jpg"],
-  ["Alternatives to N8N in 2026", "stop n8n.jpg"],
-  ["VIBE CODING FULL COURSE: Gemini 3.1 + Antigravity", "vibe coding.jpg"],
-  ["Agentic Workflow for Businesses", "agentic workflow.jpg"],
+  ["N8N Blog Writing Agent", "N8N Blog Writing Agent.jpg"],
+  ["N8N Whatsapp Agent", "N8N Whatsapp Agent.jpg"],
+  ["Hidden Claude Code Skills", "Hidden Claude Code Skills.jpg"],
+  ["$50k+ App Ideas", "$50k+ App Ideas.jpg"],
+  ["Claude and N8N Comparison", "Claude and N8N Comparison.jpg"],
+  ["Claude Memory Change", "Claude Memory Change.jpg"],
+  ["Claude Cowork Automations", "Claude Cowork Automations.jpg"],
+  ["N8N Web Scraping", "N8N Web Scraping.jpg"],
+  ["Google Credentials Setup", "Google Credentials Setup.jpg"],
+  ["Antigravity Complete Course", "Antigravity Complete Course.jpg"],
+  ["37 N8N Tips", "37 N8N Tips.jpg"],
+  ["Claude Code Advanced Course", "Claude Code Advanced Course.jpg"],
+  ["Build and Sell with Claude", "Build and Sell with Claude.jpg"],
+  ["Claude Website Hacks", "Claude Website Hacks.jpg"],
+  ["Fixing Claude Context", "Fixing Claude Context.jpg"],
+  ["27 Claude Tips", "27 Claude Tips.jpg"],
+  ["Automated Facless Shorts", "Automated Facless Shorts.jpg"],
+  ["Claude Marketing", "Claude Marketing.jpg"],
+  ["Build a Rag Agent", "Build a Rag Agent.jpg"],
+  ["Youtube Automations", "Youtube Automations.jpg"],
+  ["N8N Blogging Automation", "N8N Blogging Automation.jpg"],
+  ["N8N MCP Servers", "N8N MCP Servers.jpg"],
+  ["Gmail Automation", "Gmail Automation.jpg"],
+  ["N8N Alternatives", "N8N Alternatives.jpg"],
+  ["Vibe Coding Masterclass", "Vibe Coding Masterclass.jpg"],
+  ["Agentic Workflow for Businesses", "Agentic Workflow for Businesses.jpg"],
 ].map(([title, image], i) => ({
   title,
   image: packThumb("agentic ai", image),
@@ -111,35 +113,35 @@ const AGENTIC_ROWS: VaultCourseRow[] = [
 }));
 
 const AI_CONTENT_ROWS: VaultCourseRow[] = [
-  ["Beginners Guide to Faceless YouTube in 2026 (3 hours)", "faceless youtube.jpg"],
-  ["New YouTube Policy ENDS These Faceless YouTube Channels", "youtube policy.jpg"],
-  ["Start YouTube Automation in 2026 (Step By Step) NO FACE", "start youtube automation.jpg"],
-  ["Build Faceless YouTube Channels Using Just ONE AI Tool (Genspark AI)", "genspark ai.jpg"],
-  ["Build a VIRAL AI Movie Channel Using Only AI Tools", "movie channel.jpg"],
-  ["Create Viral High RPM Finance Videos Using AI (Full Blueprint)", "rpm finance.jpg"],
-  ["Make VIRAL 3D Animated Videos Using FREE AI Tools (FULL COURSE)", "3d animated videos.jpg"],
-  ["Build a Viral AI Influencer (AI Instagram Models)", "aitana lopez instagram.jpg"],
-  ["Make a VIRAL AI Documentary Channel Using FREE Tools (FULL COURSE)", "ai documentory.jpg"],
-  ["Build a VIRAL Philosophy Channel Using FREE AI Tools (FULL COURSE)", "philosphy channel.jpg"],
-  ["Use AI to Build a VIRAL Prehistoric Faceless Channel (Full Course)", "perhistoric channel.jpg"],
-  ["Clone a VIRAL 3D Documentary Channel Using AI (Full Course)", "cloned 3d.jpg"],
-  ["Make VIRAL Geography Shorts Using Only AI (FULL GUIDE)", "geography.jpg"],
-  ["Build a Viral Universe Documentary Channel Using Only AI (Step by Step!)", "universe channel.jpg"],
-  ["ACTUALLY Go Viral", "5000 studied.jpg"],
-  ["50 Easy Faceless Niches", "50 niches.jpg"],
-  ["Create 1,000 YouTube Shorts Using FREE AI - Free Auto Shorts in Bulk", "1000 shorts.jpg"],
-  ["Crack The NEW Algorithm", "70+ crack algo.jpg"],
-  ["These Faceless YouTube Niches Are Now BANNED", "banned.jpg"],
-  ["Write Faceless YouTube Scripts That Get 100s Of Millions Of Views", "100 millions views.jpg"],
-  ["The Smart Way to Build a Faceless Finance Channel", "nick invests exposed.jpg"],
-  ["New YouTube Shorts Niche That No One Is Doing Yet (And It's Exploding)", "exploding.jpg"],
-  ["Create Motion Graphics videos in MINUTES with AI", "motion graphics.jpg"],
-  ["Viral Faceless Stickman POV", "stickan pov.jpg"],
-  ["The Secret NotebookLM Workflow Every YouTuber Needs!", "youtuber need!.jpg"],
-  ["Create viral 3D documentary videos using ai(FERN 3D STYLE)", "fern 3d style.jpg"],
-  ["Make VIRAL Life Advice Videos Using Only FREE AI Tools", "life advice.jpg"],
-  ["Create Viral inspirational finance Videos with Free AI Tools", "inspirational finance.jpg"],
-  ["Clone ANY YouTube Channel With AI (NotebookLM Hack)", "clone any channel.jpg"],
+  ["Guide to Faceless Youtube", "Guide to Faceless Youtube.jpg"],
+  ["Understanding Youtube Policy", "Understanding Youtube Policy.jpg"],
+  ["Step by Step Youtube Automation", "Step by Step Youtube Automation.jpg"],
+  ["Faceless Youtube Content", "Faceless Youtube Content.jpg"],
+  ["Viral AI Movie Videos", "Viral AI Movie Videos.jpg"],
+  ["High RPM Finance Videos", "High RPM Finance Videos.jpg"],
+  ["Viral 3D Animated Videos", "Viral 3D Animated Videos.jpg"],
+  ["Create AI Influencer", "Create AI Influencer.jpg"],
+  ["Viral AI Documentary Videos", "Viral AI Documentary Videos.jpg"],
+  ["Viral Philosophy Videos", "Viral Philosophy Videos.jpg"],
+  ["Viral Prehistoric Videos", "Viral Prehistoric Videos.jpg"],
+  ["Viral AI 3D Documentary Videos", "Viral AI 3D Documentary Videos.jpg"],
+  ["Viral Geography Videos", "Viral Geography Videos.jpg"],
+  ["Viral Physics Videos", "Viral Physics Videos.jpg"],
+  ["How to go Viral", "How to go Viral.jpg"],
+  ["50 Faceless Niches", "50 Faceless Niches.jpg"],
+  ["Creating Bulk Shorts", "Creating Bulk Shorts.jpg"],
+  ["The Youtube Algorithm", "The Youtube Algorithm.jpg"],
+  ["Banned Youtube Niches", "Banned Youtube Niches.jpg"],
+  ["AI Youtube Scripts", "AI Youtube Scripts.jpg"],
+  ["Faceless Finance Content", "Faceless Finance Content.jpg"],
+  ["New Shorts Niche", "New Shorts Niche.jpg"],
+  ["AI Motion Graphics", "AI Motion Graphics.jpg"],
+  ["Viral Stickman Videos", "Viral Stickman Videos.jpg"],
+  ["AI Workflow for Youtube", "AI Workflow for Youtube.jpg"],
+  ["Viral 3D FERN Videos", "Viral 3D FERN Videos.jpg"],
+  ["Viral Life Advice Videos", "Viral Life Advice Videos.jpg"],
+  ["Viral Inspirational Videos", "Viral Inspirational Videos.jpg"],
+  ["Clone Any Content", "Clone Any Content.jpg"],
 ].map(([title, image], i) => {
   const slug = slugIndex("ai_content", i + 1);
   const unitPrice = tempTestPrice(slug, VAULT_MODULE_UNIT_USD);

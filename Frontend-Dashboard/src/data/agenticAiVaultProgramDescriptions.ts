@@ -68,7 +68,7 @@ Operational and Administrative Automation: How to simplify daily work such as em
 export const AGENTIC_AI_PROGRAM_DESCRIPTIONS: Readonly<Record<string, string>> = {
   __module_pack__: AGENTIC_VAULT_PACK_STRUCTURED_DESCRIPTION,
 
-  "Build a Blog Writing Agent With N8N": `Programme Introduction
+  "N8N Blog Writing Agent": `Programme Introduction
 Tired of staring at a blank screen trying to write blog posts that rank on Google? This course fixes that. You'll learn to build a smart AI "blogging agent" that acts as your personal writer, editor, and graphic designer. After this course, you'll have a powerful digital assistant that generates high-quality content for your website effortlessly.
 Programme Description
 This course shows you how to create an automated blogging assistant using a tool called n8n. You will learn exactly how to set up an AI that researches topics, writes SEO-friendly articles, generates matching pictures, and posts them for you. It will save you hours of typing and significantly improve your website's search engine traffic.
@@ -86,7 +86,7 @@ What You Will Learn
 •	How to text your agent using Telegram from your phone
 •	Step-by-step instructions for wiring it all together in n8n`,
 
-  "Build a WhatsApp Agent with n8n": `Programme Introduction
+  "N8N Whatsapp Agent": `Programme Introduction
 Are you drowning in customer messages on WhatsApp? Is it hard to reply to everyone while trying to run your business? This course teaches you how to set up an AI assistant that answers your WhatsApp messages for you. You will automate your replies, book meetings, and get back the time you need to focus on what really matters.
 Programme Description
 This course is a step-by-step guide to creating a smart customer service bot for WhatsApp using n8n. You will learn how to connect an AI brain to your business number. By the end, you will have a fully functioning digital employee that chats with your customers 24/7. It’s a massive upgrade for any small business.
@@ -106,7 +106,7 @@ What You Will Learn
 •	Handling dozens of messages at once without high costs
 •	Tricks to make your WhatsApp automation flawless`,
 
-  "Build Apps With secret Claude Code Skill": `Programme Introduction
+  "Hidden Claude Code Skills": `Programme Introduction
 Do you have a great app idea but feel totally confused about where to start? Most apps fail because they lack a solid plan. This course shows you how to use AI to map out, plan, and structure your application before you build it. You will learn the "secret skills" to turn a vague idea into a professional roadmap, making building the actual app incredibly easy.
 Programme Description
 This course focuses on the planning and architecture side of software. You will learn how to use Claude Code to automatically generate the blueprints for your app. By the end, you'll have all the necessary documents, roadmaps, and tech choices decided for you. It simplifies the hardest part of software development so you avoid costly mistakes.
@@ -127,7 +127,7 @@ What You Will Learn
 •	Deciding on the best tech stack, logins, and payment systems
 •	How to actually launch the app and get your first users`,
 
-  "Claude Code + Consensus for INSANE $50k+ App Ideas": `Programme Introduction
+  "$50k+ App Ideas": `Programme Introduction
 Want to build an app but have no idea what people actually want? Stop guessing! This course shows you how to use AI to find million-dollar app ideas backed by actual scientific research. You will learn how to scan real-world data to find massive problems that people will happily pay you to solve.
 Programme Description
 This course pairs Claude Code with an AI tool called Consensus, which reads over 200 million research papers. You will learn how to extract massive, proven problems from this data and design software solutions for them. You'll stop building apps based on guesswork and start building tools based on hard facts and real human needs.
@@ -147,7 +147,7 @@ What You Will Learn
 •	Tips for building these researched apps using AI coding
 •	Enhancing your app's value with scientific insights`,
 
-  "Is Claude Code Better than n8n": `Programme Introduction
+  "Claude and N8N Comparison": `Programme Introduction
 Do visual drag-and-drop workflow tools give you a headache? Are you tired of connecting endless messy boxes in n8n? This course will show you a better way. You will learn how to use Claude Code to simply type what you want to happen, and let the AI build the n8n workflow for you perfectly.
 Programme Description
 This course merges the power of AI coding with workflow automation. Instead of getting lost in complicated visual maps, you will learn how to command Claude Code to write and deploy n8n workflows for you. It’s a massively efficient skill that lets you build complex automations in half the time.
@@ -170,7 +170,7 @@ What You Will Learn
 •	The best ways to talk to Claude to get perfect automations
 •	Fixing annoying API and connection errors`,
 
-  "Claude Code Memory Change": `Programme Introduction
+  "Claude Memory Change": `Programme Introduction
 Are you tired of having to re-explain your business, your project, or your coding rules to your AI every single day? This course introduces a groundbreaking fix. You will learn how to give your AI an infinite, permanent memory. Once you set this up, your AI will never forget a detail, making it feel like a true digital partner.
 Programme Description
 This course teaches you how to build a "semantic memory system" using Claude and a database called Pinecone. You will learn how to automatically save every important rule, file, and conversation you have. When you ask a question weeks later, the AI instantly searches this vault and remembers exactly what you are talking about.
@@ -212,7 +212,7 @@ What You Will Learn
 •	Getting an automatic morning email with your tasks for the day
 •	Having the AI draft email replies that actually sound like you`,
 
-  "Scrap Any Website with N8N": `Programme Introduction
+  "N8N Web Scraping": `Programme Introduction
 Do you need to copy pricing data, news articles, or competitor lists from a website, but don't know how to code? Stop doing it manually! This course teaches you how to build a digital robot that goes to any website, reads the information, and neatly saves it into a spreadsheet for you, entirely code-free.
 Programme Description
 This course focuses on the highly valuable skill of "web scraping." You will learn how to set up n8n workflows that act like a human browsing the internet. You will command the system to extract specific text and numbers from websites and organize that messy data into clean, easy-to-read Google Sheets. 
@@ -235,7 +235,7 @@ What You Will Learn
 •	The ethical rules of scraping so you don't get banned from websites
 •	Fixing common errors when websites try to block you`,
 
-  "Set up Google Credentials in n8n": `Programme Introduction
+  "Google Credentials Setup": `Programme Introduction
 Trying to connect Google Drive or Gmail to your automations, but getting blocked by confusing security screens? Dealing with cloud permissions can be a nightmare for beginners. This rapid-fire course removes all the headache. In just five minutes, you will learn exactly which buttons to click to securely connect your Google apps to n8n.
 Programme Description
 This is a strict, no-fluff technical guide to navigating Google Cloud security. You will learn how to generate the exact keys, passwords, and permissions needed to make n8n talk to your Google account safely. This is a foundational skill that unlocks the ability to automate spreadsheets, documents, and emails.
@@ -254,7 +254,7 @@ What You Will Learn
 •	How to pull files from Drive directly into your automation workflows
 •	Tips for adding extra apps like Google Sheets or Slides later`,
 
-  "Google Antigravity FULL COURSE 2 HOURS": `Programme Introduction
+  "Antigravity Complete Course": `Programme Introduction
 Tired of paying developers thousands of dollars for simple apps? Or spending months trying to learn complex code? Google Antigravity is a revolutionary new way to build software. This course teaches you how to simply talk to AI agents, give them instructions, and watch as they write, test, and launch your application for you.
 Programme Description
 This is a comprehensive guide to building software without coding. You will learn how to use a team of AI agents inside Google Antigravity to design websites and automate tools. The AI does the heavy lifting; your job is just to manage the project. This is the fastest way to turn your ideas into real, working technology.
@@ -277,7 +277,7 @@ What You Will Learn
 •	Watching real apps being built live on screen
 •	How to troubleshoot if the AI gets confused`,
 
-  "n8n Tutorial 37 Tips and Tricks (n8n Masterclass)": `Programme Introduction
+  "37 N8N Tips": `Programme Introduction
 Feeling overwhelmed by n8n? Whether you are a total beginner making your first workflow, or an intermediate user getting stuck on errors, this masterclass is for you. We cover 37 essential, rapid-fire tips that will teach you how to navigate the software, fix broken automations, and organize your projects like a seasoned professional.
 Programme Description
 This is a massive collection of "aha!" moments for n8n users. You will learn the hidden shortcuts, debugging tricks, and data management skills that separate beginners from experts. By the time you finish, you will know how to confidently build, test, and host complex automations without getting frustrated.
@@ -305,7 +305,7 @@ What You Will Learn
 •	Hosting n8n on your own private server for ultimate control
 •	Querying databases directly using RAG techniques`,
 
-  "CLAUDE CODE ADVANCED COURSE ? 3 HOURS": `Programme Introduction
+  "Claude Code Advanced Course": `Programme Introduction
 Already know the basics of Claude Code but feel like you've hit a wall? This course is for users who want to go from beginner to absolute expert. You will push past the frustration of simple prompts and learn how to manage massive projects, automate your web browser, and command entire teams of AI agents to work for you simultaneously.
 Programme Description
 This is an in-depth masterclass for advanced AI users. You will learn how to drastically optimize how your AI writes code, handle massive files, and run extreme parallel tasks (making the AI do 10 things at once). These are the professional skills that save developers thousands of hours and completely change how they work.
@@ -330,7 +330,7 @@ What You Will Learn
 •	Enterprise-level security for large software projects
 •	What the future of AI coding looks like`,
 
-  "CLAUDE CODE FULL COURSE 4 HOURS ? Build & Sell (2026)": `Programme Introduction
+  "Build and Sell with Claude": `Programme Introduction
 Always wanted to build a web app but don't know the first thing about coding? This 4-hour masterclass is your complete A-to-Z guide. We start at the very beginning—downloading the tools—and take you all the way to building and launching a live web app. You will learn the exact skills needed to build digital products you can actually sell.
 Programme Description
 This is the ultimate beginner-to-intermediate coding bootcamp using Claude Code. You will learn everything from setting up your digital workspace to managing complex folders, using different AI coding modes, and automating your daily life. It is highly practical; you will learn by building real things you can use immediately.
@@ -360,7 +360,7 @@ What You Will Learn
 •	Managing "work trees" so you never lose your progress
 •	Scaling your projects up for real-world production`,
 
-  "4 Claude Code Hacks To Make Any Website Look Pro": `Programme Introduction
+  "Claude Website Hacks": `Programme Introduction
 Frustrated that your websites look like they were made by a beginner? This course is the shortcut to creating stunning, high-end websites instantly. Using four simple tools, you will learn to make your web pages look professional, modern, and eye-catching. You will leave this course able to design landing pages that immediately grab attention.
 Programme Description
 This course teaches you how to transform a boring website into a visual masterpiece. You will learn four easy "hacks" using Claude Code that require absolutely zero graphic design or traditional coding skills. You’ll learn to add impressive 3D graphics and animations that make your site look like you paid an agency thousands of dollars to build it.
@@ -380,7 +380,7 @@ What You Will Learn
 •	Stealing design inspiration from giants like Netflix
 •	Creating engaging content that keeps visitors scrolling`,
 
-  "12 Ways to Fix Context in Claude Code": `Programme Introduction
+  "Fixing Claude Context": `Programme Introduction
 Are you struggling to keep your instructions clear while using Claude Code? Just like a messy desk, your AI's "context" can get cluttered the more you use it. This course will show you 12 simple ways to organize that workspace. After taking this course, you'll be able to manage your AI better and make Claude Code work for you much faster.
 Programme Description
 This course is all about improving how you communicate with Claude Code. You'll learn 12 practical tips to keep your AI's memory organized and efficient. By the end, you'll be able to code without getting bogged down by unnecessary information. This will save you hours of frustration and help you work effectively.
@@ -402,7 +402,7 @@ What You Will Learn
 •	Removing unused connections to save memory space
 •	Using "subagents" to break down massive projects`,
 
-  "27 Claude Code TIPS": `Programme Introduction
+  "27 Claude Tips": `Programme Introduction
 Are you feeling lost when using Claude Code? Don't waste time trying to figure out all the buttons and commands on your own! This course is here to save you time. With 27 highly practical tips, you'll be able to use Claude Code like a seasoned pro. After completing this, you'll confidently build beautiful websites and manage digital projects with ease.
 Programme Description
 This program gives you 27 direct, easy-to-understand shortcuts that will drastically improve your coding experience. You will learn the hidden tricks to creating stunning websites and handling multiple tasks at once. These tips will help you avoid the most common beginner mistakes and rapidly speed up your learning curve.
@@ -430,7 +430,7 @@ What You Will Learn
 •	Compiling your conversation history
 •	Analyzing your progress through insights reports`,
 
-  "Automated Faceless Shorts with AI": `Programme Introduction
+  "Automated Facless Shorts": `Programme Introduction
 Tired of spending hours recording and editing videos for YouTube? Overwhelmed by cameras, microphones, and editing software? This course removes all of that. You will learn how to create and publish highly engaging "faceless" short videos using entirely automated AI. You will build a system that makes videos for you, letting your channel grow while you sleep.
 Programme Description
 This course teaches you how to put your YouTube content creation on autopilot. You will learn, step-by-step, how to automatically generate video ideas, create visuals, produce the final video, and add a voiceover. It’s an incredibly valuable skill that saves you endless hours while rapidly building your online audience.
@@ -451,7 +451,7 @@ What You Will Learn
 •	Ways to scale up and produce even more videos
 •	How to manage the costs of the AI tools you use`,
 
-  "Claude Cowork Marketing": `Programme Introduction
+  "Claude Marketing": `Programme Introduction
 Struggling to get customers because marketing feels too expensive and confusing? You don't need a huge budget or a massive team anymore. This course teaches you how to use AI to act as an elite marketing department. You will learn how to track trends, design materials, and beat your competitors—all by yourself.
 Programme Description
 This program breaks down the seven essential marketing skills you can entirely automate using AI. You will learn to configure systems that constantly watch your industry, gather intelligence on your rivals, and create high-converting promotional materials. It’s like hiring a full-time marketing agency for free.
@@ -472,7 +472,7 @@ What You Will Learn
 •	Designing professional marketing materials in seconds
 •	Building a complete productivity system connecting Notion and your AI`,
 
-  "From Zero to RAG Agent": `Programme Introduction
+  "Build a Rag Agent": `Programme Introduction
 Curious about how companies build AIs that know all their private company secrets? Normal AI only knows what is public on the internet. This course teaches you how to safely feed your own private PDFs, manuals, and documents into an AI without writing any code. You will build an assistant that is an expert on your specific data.
 Programme Description
 This course introduces you to "RAG" (Retrieval-Augmented Generation) in a completely beginner-friendly, no-code way. You will learn how to take a stack of your own documents, load them into a secure database, and build a chat window where you can ask questions and get answers based only on your files.
@@ -495,7 +495,7 @@ What You Will Learn
 •	Automating updates so the AI always has your newest files
 •	Managing this entire complex system without writing code`,
 
-  "Insane Youtube Automations": `Programme Introduction
+  "Youtube Automations": `Programme Introduction
 Do you want to run a highly profitable YouTube channel without ever showing your face or editing a single clip? This course is the ultimate blueprint for automated video creation. You will learn how to connect powerful AI tools together to write, voice, and edit viral short videos completely automatically.
 Programme Description
 This course breaks down the exact technical pipeline to build a "YouTube Shorts" factory. You will learn how to take a simple one-sentence idea and have AI generate the script, the images, and the human-sounding voice. The system will then edit it all together perfectly. You get to be the director while the AI does the grueling production work.
@@ -516,7 +516,7 @@ What You Will Learn
 •	Uploading your massive video files to the cloud safely
 •	Exporting a final, polished video ready to go viral`,
 
-  "n8n Blogging Automation: Generate SEO Blogs in Minutes": `Programme Introduction
+  "N8N Blogging Automation": `Programme Introduction
 Do you want a blog that brings thousands of visitors to your website, but you hate writing? This course is your solution. You will learn how to build an automated machine that researches topics, finds keywords, and writes perfectly formatted articles that Google loves—all in a matter of minutes.
 Programme Description
 This course focuses on building a commercial-grade content factory using n8n. You will learn the strict rules of Search Engine Optimization (SEO) and how to program an AI to follow them perfectly. Not only will this save you time, but you can easily sell this automated blogging service to other businesses for recurring income.
@@ -536,7 +536,7 @@ What You Will Learn
 •	How to package this exact system and sell it to clients
 •	Tweaking the AI's tone for different industries (e.g., medical vs. tech)`,
 
-  "n8n Tutorial Build ANYTHING with MCP Servers in n8n (Beginner to Pro)": `Programme Introduction
+  "N8N MCP Servers": `Programme Introduction
 Do you want to build automations that pull data from the internet, but feel blocked by technical hurdles? This course unlocks the ultimate superpower in automation: MCP Servers. You will learn how to give your AI the ability to securely browse websites, scrape data, and connect deep into the web to build truly limitless tools.
 Programme Description
 This course takes you from a beginner to a pro at managing server connections inside n8n. You will learn how to set up web scrapers that ethically copy data from websites and feed it directly into your AI brains. It is a highly practical, hands-on course that gives you complete control over web data.
@@ -558,7 +558,7 @@ What You Will Learn
 •	Testing your connections to make sure the data flows safely
 •	Building custom, powerful automation tools with total confidence`,
 
-  "Never label gmail emails again": `Programme Introduction
+  "Gmail Automation": `Programme Introduction
 Is your email inbox a chaotic mess of thousands of unread messages? Are you tired of dragging emails into folders? This course will rescue your inbox. You will learn how to train an AI to read your incoming emails, understand what they are about, and sort them into the perfect folders automatically.
 Programme Description
 This course teaches you how to build a smart email classification system. By connecting AI to your Gmail, you will create a digital assistant that instantly knows if an email is a work project, a personal note, a receipt, or spam. It will clean up your new emails and even organize years of old, messy emails in minutes.
@@ -577,7 +577,7 @@ What You Will Learn
 •	Testing the system safely so it doesn't delete important things
 •	Optimizing the workflow so it doesn't crash when sorting 10,000 emails`,
 
-  "Alternatives to N8N in 2026": `Programme Introduction
+  "N8N Alternatives": `Programme Introduction
 Are visual drag-and-drop workflow builders starting to feel clunky and slow? The future of automation is changing rapidly. This course introduces you to "GENTIC workflows"—a new method where you simply type what you want to happen in plain English, and the system builds the automation instantly without any messy visual boxes.
 Programme Description
 This course prepares you for the next generation of digital automation. You will move away from traditional platforms and learn how to use Claude Code and tools like Trigger.dev to build automations using just text. It is a faster, cleaner, and highly demanded skill that will put you years ahead of average automation builders.
@@ -597,7 +597,7 @@ What You Will Learn
 •	Troubleshooting code-based workflows easily
 •	Hands-on experience building real automations without visual nodes`,
 
-  "VIBE CODING FULL COURSE: Gemini 3.1 + Antigravity": `Programme Introduction
+  "Vibe Coding Masterclass": `Programme Introduction
 Are you wasting time trying to learn complex programming languages from scratch? Building an app can feel overwhelming and often leaves people stuck at the beginner level for months. This course introduces "Vibe Coding"—a revolutionary method where you use plain English to instruct Gemini 3.1 and Google Antigravity to build the software for you. Launch your ideas faster than ever before.
 Programme Description
 This course is a complete guide to building functioning web applications without having to manually type out complex syntax. You will learn the exact sequence of steps to configure your AI assistant, write crystal-clear plain English instructions, and let the AI generate the actual code. It is the perfect entry point for non-technical founders to build real digital products.
@@ -637,32 +637,32 @@ What You Will Learn
 };
 const AGENTIC_SLUG_TO_KEY: Readonly<Record<string, string>> = {
   agentic_ai: "__module_pack__",
-  "Build a Blog Writing Agent With N8N": "Build a Blog Writing Agent With N8N",
-  agentic_ai_c01: "Build a Blog Writing Agent With N8N",
-  agentic_ai_c02: "Build a WhatsApp Agent with n8n",
-  agentic_ai_c03: "Build Apps With secret Claude Code Skill",
-  agentic_ai_c04: "Claude Code + Consensus for INSANE $50k+ App Ideas",
-  agentic_ai_c05: "Is Claude Code Better than n8n",
-  agentic_ai_c06: "Claude Code Memory Change",
+  "N8N Blog Writing Agent": "N8N Blog Writing Agent",
+  agentic_ai_c01: "N8N Blog Writing Agent",
+  agentic_ai_c02: "N8N Whatsapp Agent",
+  agentic_ai_c03: "Hidden Claude Code Skills",
+  agentic_ai_c04: "$50k+ App Ideas",
+  agentic_ai_c05: "Claude and N8N Comparison",
+  agentic_ai_c06: "Claude Memory Change",
   agentic_ai_c07: "Claude Cowork Automations",
-  agentic_ai_c08: "Scrap Any Website with N8N",
-  agentic_ai_c09: "Set up Google Credentials in n8n",
-  agentic_ai_c10: "Google Antigravity FULL COURSE 2 HOURS",
-  agentic_ai_c11: "n8n Tutorial 37 Tips and Tricks (n8n Masterclass)",
-  agentic_ai_c12: "CLAUDE CODE ADVANCED COURSE — 3 HOURS",
-  agentic_ai_c13: "CLAUDE CODE FULL COURSE 4 HOURS — Build & Sell (2026)",
-  agentic_ai_c14: "4 Claude Code Hacks To Make Any Website Look Pro",
-  agentic_ai_c15: "12 Ways to Fix Context in Claude Code",
-  agentic_ai_c16: "27 Claude Code TIPS",
-  agentic_ai_c17: "Automated Faceless Shorts with AI",
-  agentic_ai_c18: "Claude Cowork Marketing",
-  agentic_ai_c19: "From Zero to RAG Agent",
-  agentic_ai_c20: "Insane Youtube Automations",
-  agentic_ai_c21: "n8n Blogging Automation: Generate SEO Blogs in Minutes",
-  agentic_ai_c22: "n8n Tutorial Build ANYTHING with MCP Servers in n8n (Beginner to Pro)",
-  agentic_ai_c23: "Never label gmail emails again",
-  agentic_ai_c24: "Alternatives to N8N in 2026",
-  agentic_ai_c25: "VIBE CODING FULL COURSE: Gemini 3.1 + Antigravity",
+  agentic_ai_c08: "N8N Web Scraping",
+  agentic_ai_c09: "Google Credentials Setup",
+  agentic_ai_c10: "Antigravity Complete Course",
+  agentic_ai_c11: "37 N8N Tips",
+  agentic_ai_c12: "Claude Code Advanced Course",
+  agentic_ai_c13: "Build and Sell with Claude",
+  agentic_ai_c14: "Claude Website Hacks",
+  agentic_ai_c15: "Fixing Claude Context",
+  agentic_ai_c16: "27 Claude Tips",
+  agentic_ai_c17: "Automated Facless Shorts",
+  agentic_ai_c18: "Claude Marketing",
+  agentic_ai_c19: "Build a Rag Agent",
+  agentic_ai_c20: "Youtube Automations",
+  agentic_ai_c21: "N8N Blogging Automation",
+  agentic_ai_c22: "N8N MCP Servers",
+  agentic_ai_c23: "Gmail Automation",
+  agentic_ai_c24: "N8N Alternatives",
+  agentic_ai_c25: "Vibe Coding Masterclass",
   agentic_ai_c26: "Agentic Workflow for Businesses",
 };
 

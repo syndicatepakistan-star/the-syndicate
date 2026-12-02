@@ -59,7 +59,7 @@ How to pick the best topics that people actually want to watch and that advertis
 export const AI_CONTENT_PROGRAM_DESCRIPTIONS: Readonly<Record<string, string>> = {
   __module_pack__: AI_CONTENT_VAULT_PACK_STRUCTURED_DESCRIPTION,
 
-  "Beginners Guide to Faceless YouTube in 2026 (3 hours)": `Programme Introduction
+  "Guide to Faceless Youtube": `Programme Introduction
 Are you feeling lost about how to start a channel without showing your face? Maybe you want to make money online but don't know the steps? This course will clear up all your questions. You will learn how to create and manage channels that can earn you an income. After completing this course, you’ll have the skills to set up your own page and start growing.
 
 Programme Description
@@ -79,7 +79,7 @@ The most common beginner mistakes and how to skip them.
 How to use smart computer tools to make videos faster.
 How to manage your channel with very little effort once it is running.`,
 
-  "New YouTube Policy ENDS These Faceless YouTube Channels": `Programme Introduction
+  "Understanding Youtube Policy": `Programme Introduction
 Are you worried about your channel getting deleted? Many channels seem to succeed for a while, only to get banned or lose all their views suddenly. This course will help you understand the new rules of the platform and how to build a channel that is completely safe. By the end, you'll know how to protect your hard work for the long term.
 
 Programme Description
@@ -99,7 +99,7 @@ How to make money from your channel in other ways besides just ads.
 Strategies to fix a channel that is currently struggling or losing views.
 The best practices for choosing a topic based on your own interests safely.`,
 
-  "Start YouTube Automation in 2026 (Step By Step) NO FACE": `Programme Introduction
+  "Step by Step Youtube Automation": `Programme Introduction
 Are you feeling lost when it comes to starting a video channel? Do you want to build a successful online brand where the work is done automatically, without you showing your face? This course will guide you step by step through the process of setting up a hands-off video business. You’ll learn how to plan topics and set up a system that runs itself.
 
 Programme Description
@@ -119,7 +119,7 @@ The value of making one special "money video" that brings in income.
 The best tools to use if you want to run two or three channels at once.
 Tips for hiring online helpers to grow your channel even faster.`,
 
-  "Build Faceless YouTube Channels Using Just ONE AI Tool (Genspark AI)": `Programme Introduction
+  "Faceless Youtube Content": `Programme Introduction
 Are you confused about having to use ten different tools just to make one video? It can be tricky, and you might feel stuck clicking between websites. This course will guide you through the whole process using just one single, powerful tool called Genspark. By the end, you'll know how to create a full channel that attracts viewers simply and easily.
 
 Programme Description
@@ -139,7 +139,7 @@ How to create the pictures and videos without leaving the website.
 How to write the video titles and descriptions so people can find them.
 How to use the free features of the tool to save money.`,
 
-  "Build a VIRAL AI Movie Channel Using Only AI Tools": `Programme Introduction
+  "Viral AI Movie Videos": `Programme Introduction
 Are you tired of feeling stuck when it comes to making videos? Do you dream of creating short movies but think it requires a big team, actors, and a huge budget? This course is here to help you! You will learn how to create high-quality movies using smart computer tools. After completing this course, you’ll know how to set up your own movie channel and share your stories with the world.
 
 Programme Description
@@ -158,7 +158,7 @@ How to make the static pictures move and look like a real movie.
 How to add sound effects and music to make the movie feel real.
 The steps to upload your movie and help people find it easily.`,
 
-  "Create Viral High RPM Finance Videos Using AI (Full Blueprint)": `Programme Introduction
+  "High RPM Finance Videos": `Programme Introduction
 Are you struggling to create money videos that attract viewers? Do you want to make videos in topics that pay the highest amount of money per view? This course will guide you step by step. You’ll learn how to use digital tools to create popular videos about finance that earn great income. By the end, you will have the skills to build your own successful finance channel.
 
 Programme Description
@@ -178,7 +178,7 @@ How to make pictures and charts that match what you are saying.
 How to edit the video so it looks clean and professional.
 How to make a cover picture that makes people want to click.`,
 
-  "Make VIRAL 3D Animated Videos Using FREE AI Tools (FULL COURSE)": `Programme Introduction
+  "Viral 3D Animated Videos": `Programme Introduction
 Are you struggling to create videos that get noticed? Do you feel overwhelmed by the thought of having to draw cartoons or use confusing animation software? This course is here to help you. You will learn how to create eye-catching, 3D-looking animated videos using free tools. By the end, you'll be able to tell amazing visual stories that attract a large audience.
 
 Programme Description
@@ -197,7 +197,7 @@ How to make the computer draw high-quality 3D images for you.
 Techniques to make those flat images move so they look cinematic.
 How to edit the video to make sure the audio and pictures match perfectly.`,
 
-  "Build a Viral AI Influencer (AI Instagram Models)": `Programme Introduction
+  "Create AI Influencer": `Programme Introduction
 Are you curious about how some internet stars seem to come out of nowhere and gain thousands of followers? You might feel confused about how they do it. This course will show you how to create your very own digital influencer—an AI person that looks entirely real. By the end, you'll know how to build a digital model that can attract followers and make money online.
 
 Programme Description
@@ -217,7 +217,7 @@ How to make sure the face looks exactly the same in every single picture.
 How to automate posting their pictures so you don't have to do it manually.
 Simple ways to earn money from your digital character.`,
 
-  "Make a VIRAL AI Documentary Channel Using FREE Tools (FULL COURSE)": `Programme Introduction
+  "Viral AI Documentary Videos": `Programme Introduction
 Have you ever wanted to make videos about traveling the world but don’t have the money for plane tickets? Many people want to create travel documentaries but don’t know how. This course will show you how to easily create beautiful travel videos using completely free tools. By the end, you’ll be able to launch your own channel and show viewers the world from your computer.
 
 Programme Description
@@ -236,7 +236,7 @@ How to find and make beautiful pictures of cities and nature for free.
 How to edit the video easily with simple, beginner-friendly tools.
 How to get free background music that makes the video feel like a movie.`,
 
-  "Build a VIRAL Philosophy Channel Using FREE AI Tools (FULL COURSE)": `Programme Introduction
+  "Viral Philosophy Videos": `Programme Introduction
 Are you confused about how to start a video channel about deep topics? Do you feel stuck, thinking it takes too much time and effort to explain complicated ideas? This course will guide you step by step. You’ll learn how to build a highly popular channel about philosophy and deep thoughts using completely free computer tools.
 
 Programme Description
@@ -255,7 +255,7 @@ How to optimize your channel settings so people searching for advice find you.
 The steps to produce high-quality videos with a soothing voice.
 How to edit your videos using free tools for a clean, peaceful finish.`,
 
-  "Use AI to Build a VIRAL Prehistoric Faceless Channel (Full Course)": `Programme Introduction
+  "Viral Prehistoric Videos": `Programme Introduction
 Are you confused about how to start a video channel that stands out? Do you feel stuck trying to find a topic that isn't too crowded? This course will help you create your own channel focused entirely on dinosaurs and prehistoric life! You will learn to use smart tools that make the process incredibly easy and fun.
 
 Programme Description
@@ -274,7 +274,7 @@ How to write thrilling stories about ancient creatures.
 How to make the computer draw realistic pictures of dinosaurs.
 How to add dinosaur roars and sound effects to make the video exciting.`,
 
-  "Clone a VIRAL 3D Documentary Channel Using AI (Full Course)": `Programme Introduction
+  "Viral AI 3D Documentary Videos": `Programme Introduction
 Are you tired of feeling stuck and overwhelmed when trying to come up with a new channel idea? Do you want to grow a channel without spending a fortune on editors? This course is here to help you. You will learn how to look at a highly successful 3D documentary channel and copy its exact business model safely and legally to create your own success.
 
 Programme Description
@@ -293,7 +293,7 @@ How to use the computer to generate your channel name and description.
 Techniques for writing stories that sound like a professional documentary.
 How to make the exact style of pictures and animations that successful channels use.`,
 
-  "Make VIRAL Geography Shorts Using Only AI (FULL GUIDE)": `Programme Introduction
+  "Viral Geography Videos": `Programme Introduction
 Do you want to create popular short videos but feel stuck or overwhelmed? Many people think making hit videos is too hard. This course will show you a simple way to create fun, short videos about geography and maps using smart tools. You will learn step-by-step how to make engaging videos that can attract millions of views very quickly.
 
 Programme Description
@@ -312,7 +312,7 @@ How to create eye-catching map animations that move on the screen.
 Techniques for editing your video easily in free software.
 How to add words on the screen (captions) so people can read along.`,
 
-  "Build a Viral Universe Documentary Channel Using Only AI (Step by Step!)": `Programme Introduction
+  "Viral Physics Videos": `Programme Introduction
 Are you fascinated by space but feel overwhelmed by the thought of creating a documentary? Maybe you think you need a lot of money and special skills to make videos about the universe. This course is for you! We will guide you step by step in building your own successful documentary channel about space using simple tools.
 
 Programme Description
@@ -332,7 +332,7 @@ How to create serious, educational voices using the computer.
 How to find and make beautiful video clips of the universe.
 How to edit the video and add background music to make it exciting.`,
 
-  "ACTUALLY Go Viral": `Programme Introduction
+  "How to go Viral": `Programme Introduction
 Are you struggling to make your videos stand out? Do you feel lost when it comes to figuring out what people want to watch? This course will help you unlock the secrets of videos that get millions of views. We looked at 5,000 popular videos to find the exact rules they follow. After this course, you'll know the actual formula for success.
 
 Programme Description
@@ -351,7 +351,7 @@ Tips for designing cover pictures and titles that demand to be clicked.
 How to write winning stories by combining unique ideas with proven rules.
 How to use computer tools to speed up your research so you never run out of ideas.`,
 
-  "50 Easy Faceless Niches": `Programme Introduction
+  "50 Faceless Niches": `Programme Introduction
 Are you confused about what topic to choose for your video channel? Do you feel stuck and don’t know where to start? This course will guide you through 50 easy topics that can bring you success without ever showing your face. After this course, you’ll have a clear idea of what kind of videos to make and how to earn money from them.
 
 Programme Description
@@ -372,7 +372,7 @@ How to avoid the mistakes most beginners make.
 Ways to make viewers care about your videos.
 How to track your growth and know when to change your topic.`,
 
-  "Create 1,000 YouTube Shorts Using FREE AI - Free Auto Shorts in Bulk": `Programme Introduction
+  "Creating Bulk Shorts": `Programme Introduction
 Are you tired of spending hours making just one short video? Do you want to make lots of videos quickly and easily? This course will show you how to create 1,000 short videos in just 13 minutes using free computer tools. After completing this course, you'll be able to make videos on autopilot and have more time for other things.
 
 Programme Description
@@ -392,7 +392,7 @@ How to add robot voices that sound like real humans to your videos.
 Tips for creating a channel logo and banner easily.
 Strategies for staying consistent and posting every day.`,
 
-  "Crack The NEW Algorithm": `Programme Introduction
+  "The Youtube Algorithm": `Programme Introduction
 Are you struggling to make your channel take off? Maybe your videos aren't getting the views you hoped for, and the internet feels unfair. This course will guide you through the new rules of the video platform's matching system. You'll learn specific rules that top creators use to thrive. After completing this, you’ll know how to give the system exactly what it wants.
 
 Programme Description
@@ -411,7 +411,7 @@ How to create your own unique topic instead of fighting with big creators.
 Why speed and getting videos done quickly matters so much.
 How to properly use digital helpers without losing your unique human voice.`,
 
-  "These Faceless YouTube Niches Are Now BANNED": `Programme Introduction
+  "Banned Youtube Niches": `Programme Introduction
 Are you worried about starting a channel because you heard people are getting banned? Many beginners are confused about the rules and accidentally risk losing their entire channel. This course will help you understand exactly what the platform is looking for and what you must avoid. After taking this, you will sleep easily knowing your channel is 100% safe.
 
 Programme Description
@@ -431,7 +431,7 @@ Why using smart computer tools should help your creativity, not replace it entir
 How to respond if your channel ever gets accidentally flagged or paused.
 The massive benefits of focusing on making one great video instead of ten bad ones.`,
 
-  "Write Faceless YouTube Scripts That Get 100s Of Millions Of Views": `Programme Introduction
+  "AI Youtube Scripts": `Programme Introduction
 Are you struggling to create videos that keep people watching? Do you feel stuck trying to write stories that just don’t work? This course will help you learn a secret method for writing amazing video scripts. After completing the course, you will know the exact formula to write engaging stories that attract millions of views, even without showing your face!
 
 Programme Description
@@ -450,7 +450,7 @@ How to use computer tools to help you write the stories much faster.
 How to look at successful videos and borrow their writing structure safely.
 How to connect your ideas to current trends so more people click.`,
 
-  "The Smart Way to Build a Faceless Finance Channel": `Programme Introduction
+  "Faceless Finance Content": `Programme Introduction
 Are you struggling to get views on your finance videos? Do you feel stuck copying exactly what everyone else is doing, only to get zero clicks? This course will show you a much smarter way to create a finance channel. You’ll learn how to make engaging videos that stand out from the crowd. By the end, you'll be able to build a unique channel that people actually want to watch.
 
 Programme Description
@@ -470,7 +470,7 @@ How to design your channel logo and pictures so they look premium.
 How to animate your images so the video feels highly professional.
 How to add words on the screen to keep viewers engaged.`,
 
-  "New YouTube Shorts Niche That No One Is Doing Yet (And It's Exploding)": `Programme Introduction
+  "New Shorts Niche": `Programme Introduction
 Are you struggling to find a unique idea for your short videos? Do you feel lost because everyone is making the exact same content? This course is here to help you discover a hidden, secret topic that is gaining popularity very fast. After completing this course, you will know how to create exciting short videos in a category with almost no competition!
 
 Programme Description
@@ -489,7 +489,7 @@ Master the technique of adding a great voiceover to keep people listening.
 Understand exactly what makes a short video get shared rapidly.
 Get tips on how to post consistently so your channel grows fast.`,
 
-  "Create Motion Graphics videos in MINUTES with AI": `Programme Introduction
+  "AI Motion Graphics": `Programme Introduction
 Are you tired of struggling to make videos where text and shapes move around the screen? Many people find these "motion graphics" hard to create or too expensive to pay someone else for. This course will change that. You will learn how to make amazing moving videos in just minutes using free tools. By the end, you'll be able to create eye-catching videos that grab attention quickly.
 
 Programme Description
@@ -508,7 +508,7 @@ The key rules for good videos: timing, keeping it simple, and matching the audio
 Techniques for making your video look clear and high-quality.
 Tips for adding sound effects so the video feels alive.`,
 
-  "Viral Faceless Stickman POV": `Programme Introduction
+  "Viral Stickman Videos": `Programme Introduction
 Are you feeling confused about how to make a video that is actually fun to watch? Do you want to create videos that grab attention but don’t know how to draw anything more than a stick figure? This course will guide you through the exciting world of Stickman animations! You will learn incredibly easy steps to create simple, funny videos that millions of people love to watch.
 
 Programme Description
@@ -528,7 +528,7 @@ Tips for using computer tools to generate ideas and simple pictures.
 How to add funny voices and sound effects to make the video better.
 Strategies to share your funny videos so they get maximum views.`,
 
-  "The Secret NotebookLM Workflow Every YouTuber Needs!": `Programme Introduction
+  "AI Workflow for Youtube": `Programme Introduction
 Are you struggling to come up with ideas and write stories one by one? It can be confusing and take way too much time. This course will help you learn how to make videos quickly and easily using a powerful, free notebook tool from Google. By the end, you will know how to set up an automated research process so you never run out of amazing video ideas again.
 
 Programme Description
@@ -548,7 +548,7 @@ How to have the tool write a full, original story based on its research.
 How to turn that written story into a complete video with visuals.
 How to build a smarter, faster system for long-term success.`,
 
-  "Create viral 3D documentary videos using ai(FERN 3D STYLE)": `Programme Introduction
+  "Viral 3D FERN Videos": `Programme Introduction
 Are you struggling to grow your channel? Maybe you feel lost in how to create videos that look like they belong on a real television network. This course is here to help you. You will learn how to make incredible 3D documentary videos (in a very popular, highly visual style) using free tools. By the end, you’ll have a clear plan to create beautiful, deep videos.
 
 Programme Description
@@ -567,7 +567,7 @@ How to create the specific "3D style" visuals using free computer tools.
 Editing secrets that make the pictures look like they are floating on screen.
 How to use deep sound effects to make your video feel like a movie.`,
 
-  "Make VIRAL Life Advice Videos Using Only FREE AI Tools": `Programme Introduction
+  "Viral Life Advice Videos": `Programme Introduction
 Are you struggling to create videos that get noticed? Do you want to share valuable life advice and wisdom but don’t want to talk into a camera? This course will show you how to make beautiful, inspiring videos using only free computer tools. After taking this course, you will be able to create your own helpful advice videos without any prior experience.
 
 Programme Description
@@ -587,7 +587,7 @@ How to make the picture's mouth move so it looks like they are talking.
 How to find free, calming background videos to put behind your character.
 How to add smooth words on the screen so people can read the advice.`,
 
-  "Create Viral inspirational finance Videos with Free AI Tools": `Programme Introduction
+  "Viral Inspirational Videos": `Programme Introduction
 Do you want to create engaging videos about money and success but feel overwhelmed? Maybe you think you need a big budget or a camera team to get started. This course is here to help you make high-quality videos about finance using just free tools. By the end, you will know how to create and post your own popular videos easily.
 
 Programme Description
@@ -607,7 +607,7 @@ How to have the computer write your full script for you.
 How to tell the computer exactly what pictures to draw.
 How to edit the pictures and voices together into a finished video.`,
 
-  "Clone ANY YouTube Channel With AI (NotebookLM Hack)": `Programme Introduction
+  "Clone Any Content": `Programme Introduction
 Are you wasting hours trying to find good YouTube video ideas and writing scripts from scratch? Growing a channel can feel impossible when you do not know what actually works. This course shows you a smart way to use free AI tools to study successful creators and build your own content system step by step. By the end, you will be able to use AI to make high-quality videos much faster.
 
 Programme Description
@@ -625,35 +625,35 @@ How to save hours of hard work on research and writing scripts`,
 
 const AI_CONTENT_SLUG_TO_KEY: Readonly<Record<string, string>> = {
   ai_content_automation: "__module_pack__",
-  ai_content_c01: "Beginners Guide to Faceless YouTube in 2026 (3 hours)",
-  ai_content_c02: "New YouTube Policy ENDS These Faceless YouTube Channels",
-  ai_content_c03: "Start YouTube Automation in 2026 (Step By Step) NO FACE",
-  ai_content_c04: "Build Faceless YouTube Channels Using Just ONE AI Tool (Genspark AI)",
-  ai_content_c05: "Build a VIRAL AI Movie Channel Using Only AI Tools",
-  ai_content_c06: "Create Viral High RPM Finance Videos Using AI (Full Blueprint)",
-  ai_content_c07: "Make VIRAL 3D Animated Videos Using FREE AI Tools (FULL COURSE)",
-  ai_content_c08: "Build a Viral AI Influencer (AI Instagram Models)",
-  ai_content_c09: "Make a VIRAL AI Documentary Channel Using FREE Tools (FULL COURSE)",
-  ai_content_c10: "Build a VIRAL Philosophy Channel Using FREE AI Tools (FULL COURSE)",
-  ai_content_c11: "Use AI to Build a VIRAL Prehistoric Faceless Channel (Full Course)",
-  ai_content_c12: "Clone a VIRAL 3D Documentary Channel Using AI (Full Course)",
-  ai_content_c13: "Make VIRAL Geography Shorts Using Only AI (FULL GUIDE)",
-  ai_content_c14: "Build a Viral Universe Documentary Channel Using Only AI (Step by Step!)",
-  ai_content_c15: "ACTUALLY Go Viral",
-  ai_content_c16: "50 Easy Faceless Niches",
-  ai_content_c17: "Create 1,000 YouTube Shorts Using FREE AI - Free Auto Shorts in Bulk",
-  ai_content_c18: "Crack The NEW Algorithm",
-  ai_content_c19: "These Faceless YouTube Niches Are Now BANNED",
-  ai_content_c20: "Write Faceless YouTube Scripts That Get 100s Of Millions Of Views",
-  ai_content_c21: "The Smart Way to Build a Faceless Finance Channel",
-  ai_content_c22: "New YouTube Shorts Niche That No One Is Doing Yet (And It's Exploding)",
-  ai_content_c23: "Create Motion Graphics videos in MINUTES with AI",
-  ai_content_c24: "Viral Faceless Stickman POV",
-  ai_content_c25: "The Secret NotebookLM Workflow Every YouTuber Needs!",
-  ai_content_c26: "Create viral 3D documentary videos using ai(FERN 3D STYLE)",
-  ai_content_c27: "Make VIRAL Life Advice Videos Using Only FREE AI Tools",
-  ai_content_c28: "Create Viral inspirational finance Videos with Free AI Tools",
-  ai_content_c29: "Clone ANY YouTube Channel With AI (NotebookLM Hack)",
+  ai_content_c01: "Guide to Faceless Youtube",
+  ai_content_c02: "Understanding Youtube Policy",
+  ai_content_c03: "Step by Step Youtube Automation",
+  ai_content_c04: "Faceless Youtube Content",
+  ai_content_c05: "Viral AI Movie Videos",
+  ai_content_c06: "High RPM Finance Videos",
+  ai_content_c07: "Viral 3D Animated Videos",
+  ai_content_c08: "Create AI Influencer",
+  ai_content_c09: "Viral AI Documentary Videos",
+  ai_content_c10: "Viral Philosophy Videos",
+  ai_content_c11: "Viral Prehistoric Videos",
+  ai_content_c12: "Viral AI 3D Documentary Videos",
+  ai_content_c13: "Viral Geography Videos",
+  ai_content_c14: "Viral Physics Videos",
+  ai_content_c15: "How to go Viral",
+  ai_content_c16: "50 Faceless Niches",
+  ai_content_c17: "Creating Bulk Shorts",
+  ai_content_c18: "The Youtube Algorithm",
+  ai_content_c19: "Banned Youtube Niches",
+  ai_content_c20: "AI Youtube Scripts",
+  ai_content_c21: "Faceless Finance Content",
+  ai_content_c22: "New Shorts Niche",
+  ai_content_c23: "AI Motion Graphics",
+  ai_content_c24: "Viral Stickman Videos",
+  ai_content_c25: "AI Workflow for Youtube",
+  ai_content_c26: "Viral 3D FERN Videos",
+  ai_content_c27: "Viral Life Advice Videos",
+  ai_content_c28: "Viral Inspirational Videos",
+  ai_content_c29: "Clone Any Content",
 };
 
 export function aiContentTeaser(description: string): string {

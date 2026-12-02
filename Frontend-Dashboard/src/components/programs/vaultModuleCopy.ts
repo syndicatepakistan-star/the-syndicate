@@ -42,117 +42,117 @@ const PACK_FRAMING: Record<
 /** Card + modal copy keyed by exact vault module title. */
 export const VAULT_MODULE_TEASERS: Readonly<Record<string, string>> = {
   // — Agentic AI —
-  "Build a Blog Writing Agent With N8N":
+  "N8N Blog Writing Agent":
     "Manual publishing is wage labour disguised as entrepreneurship — wire an n8n blog agent that researches, drafts, and ships SEO content on command.",
-  "Build a WhatsApp Agent with n8n":
+  "N8N Whatsapp Agent":
     "Every unanswered message is lost leverage — deploy a WhatsApp agent that responds, qualifies, and converts while you control the strategy.",
-  "Build Apps With secret Claude Code Skill":
+  "Hidden Claude Code Skills":
     "Most builders rent their output — unlock the Claude Code skill layer that turns prompts into shippable applications without a dev team.",
-  "Claude Code + Consensus for INSANE $50k+ App Ideas":
+  "$50k+ App Ideas":
     "Ideas without validation die in notebooks — run this consensus protocol to surface $50k+ app concepts worth building and selling.",
-  "Is Claude Code Better than n8n":
+  "Claude and N8N Comparison":
     "Stop fighting two tools — fuse Claude Code with n8n and command automations that think, route, and execute without babysitting.",
-  "Claude Code Memory Change":
+  "Claude Memory Change":
     "Stateless agents forget your empire — install persistent memory architecture so every workflow remembers context and compounds intelligence.",
   "Claude Cowork Automations":
     "Solo execution caps your ceiling — deploy Claude Cowork automations that parallelize research, build, and ship across your stack.",
-  "Scrap Any Website with N8N":
+  "N8N Web Scraping":
     "Public data is free ammunition — scrape, structure, and route web intelligence through n8n pipelines built for operators, not hobbyists.",
-  "Set up Google Credentials in n8n":
+  "Google Credentials Setup":
     "Broken credentials kill automations before they start — lock in Google auth the right way so your agents run without silent failure.",
-  "Google Antigravity FULL COURSE 2 HOURS":
+  "Antigravity Complete Course":
     "Two hours to command Google's agentic surface — Antigravity is not a demo, it is deployment doctrine for the next automation era.",
-  "n8n Tutorial 37 Tips and Tricks (n8n Masterclass)":
+  "37 N8N Tips":
     "Amateur automations leak time — absorb 37 master-level n8n tactics that separate operators from button-clickers.",
-  "CLAUDE CODE ADVANCED COURSE — 3 HOURS":
+  "Claude Code Advanced Course":
     "Three hours of advanced Claude Code doctrine — move from prompt toy to production systems that ship, sell, and scale.",
-  "CLAUDE CODE FULL COURSE 4 HOURS — Build & Sell (2026)":
+  "Build and Sell with Claude":
     "Four hours. Build. Sell. 2026 — the full Claude Code operating system for creators who refuse to trade hours for output.",
-  "4 Claude Code Hacks To Make Any Website Look Pro":
+  "Claude Website Hacks":
     "Design debt kills conversion — four Claude Code hacks that elevate any site to premium-grade presentation without hiring a studio.",
-  "12 Ways to Fix Context in Claude Code":
+  "Fixing Claude Context":
     "Context drift destroys agent output — install twelve fixes that keep Claude Code locked on mission, memory, and measurable results.",
-  "27 Claude Code TIPS":
+  "27 Claude Tips":
     "Twenty-seven tactical edges — shortcuts, patterns, and execution layers that compress weeks of trial-and-error into one protocol.",
-  "Automated Faceless Shorts with AI":
+  "Automated Facless Shorts":
     "Short-form without automation is invisible labour — wire AI pipelines that batch-produce faceless Shorts while you command the niche.",
-  "Claude Cowork Marketing":
+  "Claude Marketing":
     "Marketing teams move slow — Claude Cowork rewrites the speed of campaign execution, research, and multi-channel deployment.",
-  "From Zero to RAG Agent":
+  "Build a Rag Agent":
     "Generic AI forgets your data — build a RAG agent from zero that retrieves, reasons, and answers with your proprietary intelligence.",
-  "Insane Youtube Automations":
+  "Youtube Automations":
     "YouTube without a machine behind you is a second job — deploy insane automation stacks that publish while you architect the channel.",
-  "n8n Blogging Automation: Generate SEO Blogs in Minutes":
+  "N8N Blogging Automation":
     "SEO blogs written by hand do not scale — generate rank-ready posts in minutes through n8n blogging automation built for volume.",
-  "n8n Tutorial Build ANYTHING with MCP Servers in n8n (Beginner to Pro)":
+  "N8N MCP Servers":
     "MCP servers unlock unlimited tool access — go beginner to pro wiring n8n into any system your empire demands.",
-  "Never label gmail emails again":
+  "Gmail Automation":
     "Inbox chaos is operational debt — automate Gmail labelling forever and reclaim the hours elite operators refuse to waste.",
-  "Alternatives to N8N in 2026":
+  "N8N Alternatives":
     "The old n8n curriculum is obsolete — learn the 2026 stack that agents, MCP, and Claude Code operators actually deploy.",
-  "VIBE CODING FULL COURSE: Gemini 3.1 + Antigravity":
+  "Vibe Coding Masterclass":
     "Vibe coding is the new compile layer — master Gemini 3.1 + Antigravity and ship products at the speed ideas arrive.",
   "Agentic Workflow for Businesses":
     "Businesses that automate last lose first — architect agentic workflows that execute revenue tasks without headcount bloat.",
 
   // — AI Content Automation —
-  "Beginners Guide to Faceless YouTube in 2026 (3 hours)":
+  "Guide to Faceless Youtube":
     "Faceless YouTube in 2026 is a warfare niche — three hours of doctrine to launch channels that scale without showing your face.",
-  "New YouTube Policy ENDS These Faceless YouTube Channels":
+  "Understanding Youtube Policy":
     "Policy shifts liquidate lazy operators — understand what ended, what survived, and how to reposition before the algorithm buries you.",
-  "Start YouTube Automation in 2026 (Step By Step) NO FACE":
+  "Step by Step Youtube Automation":
     "Step-by-step automation doctrine — start a faceless YouTube machine in 2026 without trading your identity for views.",
-  "Build Faceless YouTube Channels Using Just ONE AI Tool (Genspark AI)":
+  "Faceless Youtube Content":
     "One tool. Full channel. Zero face — Genspark AI compresses research, scripting, and production into a single command surface.",
-  "Build a VIRAL AI Movie Channel Using Only AI Tools":
+  "Viral AI Movie Videos":
     "Viral movie channels are systems, not luck — replicate the AI-only production stack that turns cinematic niches into repeatable traffic.",
-  "Create Viral High RPM Finance Videos Using AI (Full Blueprint)":
+  "High RPM Finance Videos":
     "Finance RPM is a math game — full blueprint for AI finance videos engineered for high RPM, retention, and scalable publishing.",
-  "Make VIRAL 3D Animated Videos Using FREE AI Tools (FULL COURSE)":
+  "Viral 3D Animated Videos":
     "3D animation used to require studios — produce viral 3D content with free AI tools and own the visual niche competitors cannot afford.",
-  "Build a Viral AI Influencer (AI Instagram Models)":
+  "Create AI Influencer":
     "Synthetic influence is the new frontier — build a viral AI persona with the same leverage as human creators, minus the liability.",
-  "Make a VIRAL AI Documentary Channel Using FREE Tools (FULL COURSE)":
+  "Viral AI Documentary Videos":
     "Documentary channels dominate watch time — full course on viral AI documentary production using free tools and ruthless consistency.",
-  "Build a VIRAL Philosophy Channel Using FREE AI Tools (FULL COURSE)":
+  "Viral Philosophy Videos":
     "Philosophy audiences binge — deploy free AI tools to build a viral philosophy channel that educates, retains, and monetizes.",
-  "Use AI to Build a VIRAL Prehistoric Faceless Channel (Full Course)":
+  "Viral Prehistoric Videos":
     "Prehistoric niches print views — full course on faceless prehistoric channels built entirely with AI production pipelines.",
-  "Clone a VIRAL 3D Documentary Channel Using AI (Full Course)":
+  "Viral AI 3D Documentary Videos":
     "Clone what already won — reverse-engineer a viral 3D documentary channel and redeploy the stack under your command.",
-  "Make VIRAL Geography Shorts Using Only AI (FULL GUIDE)":
+  "Viral Geography Videos":
     "Geography Shorts explode on autopilot — full guide to AI-only geography content that hooks in three seconds and scales in bulk.",
-  "Build a Viral Universe Documentary Channel Using Only AI (Step by Step!)":
+  "Viral Physics Videos":
     "Universe documentaries own curiosity — step-by-step AI channel build for cosmic niches with infinite content runway.",
-  "ACTUALLY Go Viral":
+  "How to go Viral":
     "Five thousand videos dissected — viral is not random; it is pattern. Install the evidence layer most creators never see.",
-  "50 Easy Faceless Niches":
+  "50 Faceless Niches":
     "Niche selection decides everything — fifty faceless niches explained so you deploy where competition is weak.",
-  "Create 1,000 YouTube Shorts Using FREE AI - Free Auto Shorts in Bulk":
+  "Creating Bulk Shorts":
     "Volume wins Shorts — generate one thousand Shorts with free AI bulk automation built for operators.",
-  "Crack The NEW Algorithm":
+  "The Youtube Algorithm":
     "Seventy channels cracked open — decode the new algorithm signals faceless operators use to stay ahead of policy and competition.",
-  "These Faceless YouTube Niches Are Now BANNED":
+  "Banned Youtube Niches":
     "Banned niches destroy channels overnight — know what is dead, what replaced it, and where to redeploy capital and attention.",
-  "Write Faceless YouTube Scripts That Get 100s Of Millions Of Views":
+  "AI Youtube Scripts":
     "Scripts are the weapon — learn the writing doctrine behind faceless videos that accumulate hundreds of millions of views.",
-  "The Smart Way to Build a Faceless Finance Channel":
+  "Faceless Finance Content":
     "Finance faceless is crowded — smart channel architecture exposed so you build RPM-rich finance content without copying noise.",
-  "New YouTube Shorts Niche That No One Is Doing Yet (And It's Exploding)":
+  "New Shorts Niche":
     "First movers own Shorts — exploit a new niche exploding now before saturation turns edge into commodity.",
-  "Create Motion Graphics videos in MINUTES with AI":
+  "AI Motion Graphics":
     "Motion graphics used to take days — produce broadcast-grade motion content in minutes with AI pipelines built for speed.",
-  "Viral Faceless Stickman POV":
+  "Viral Stickman Videos":
     "Stickman POV is dominating feeds — full guide to the viral faceless format competitors underestimate until it is too late.",
-  "The Secret NotebookLM Workflow Every YouTuber Needs!":
+  "AI Workflow for Youtube":
     "NotebookLM is the hidden research engine — deploy the workflow elite YouTubers use to script, clone, and outproduce channels.",
-  "Create viral 3D documentary videos using ai(FERN 3D STYLE)":
+  "Viral 3D FERN Videos":
     "FERN 3D style documentary is a category killer — create viral 3D documentary videos with AI and own the aesthetic.",
-  "Make VIRAL Life Advice Videos Using Only FREE AI Tools":
+  "Viral Life Advice Videos":
     "Life advice niches never sleep — full course on viral life advice videos using only free AI tools and systematic publishing.",
-  "Create Viral inspirational finance Videos with Free AI Tools":
+  "Viral Inspirational Videos":
     "Inspirational finance merges emotion and RPM — create viral finance motivation videos with free AI and scale the format.",
-  "Clone ANY YouTube Channel With AI (NotebookLM Hack)":
+  "Clone Any Content":
     "Competitor channels are blueprints — clone any YouTube channel with NotebookLM and redeploy proven formats faster.",
 
   // — Trading —

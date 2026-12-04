@@ -32,10 +32,7 @@ function KnightOfferFallback() {
   );
 }
 
-/**
- * Code-split offers — mount only after idle/interaction (no `ssr: false` bomb).
- * Default dynamic SSR is fine when mounted; we simply do not mount during TBT window.
- */
+
 const EliteOffersDynamic = dynamic(
   () => import("@/components/programs/ProgramsOfferSection").then((m) => m.ProgramsOfferSection),
   {
@@ -58,7 +55,6 @@ function isDesktopViewport(): boolean {
   );
 }
 
-/** Mobile — unchanged: collapse SSR browse out of paint (works on Slow 4G lab). */
 function hideSsrBrowseSiblingMobile() {
   const el = document.getElementById("programs-lcp-browse");
   if (!el) return;
@@ -73,10 +69,7 @@ function hideSsrBrowseSiblingMobile() {
   el.style.clipPath = "inset(50%)";
 }
 
-/**
- * Desktop — keep SSR box in flow (visibility only) + pull interactive up.
- * Collapsing to 1px is the desktop CLS ~0.88 culprit in Lighthouse.
- */
+
 function swapSsrBrowseSiblingDesktop(layer: HTMLElement) {
   const el = document.getElementById("programs-lcp-browse");
   if (!el) return;
@@ -97,15 +90,7 @@ function hasPackDetailsDeepLink(): boolean {
   return Boolean(parsePackDeepLinkSlug(sp.get("slug")) || sp.get("pack"));
 }
 
-/**
- * Idle-deferred interactive elite offers. Pair with server `ProgramsEliteOffersLcpFallback`
- * (`browseSibling`) so Money Mastery LCP stays a stable server <img>.
- * Pack `#details` deep links mount immediately so checkout-return URLs open Money Mastery
- * (not a Level-1 library modal).
- *
- * Desktop browseSibling: interaction-only mount + non-collapsing swap (CLS fix).
- * Mobile: existing safety timer + 1px hide (untouched).
- */
+
 export function ProgramsOfferSectionLazy({ browseSibling = false, ...props }: Props) {
   const desktopSwapRef = useRef<HTMLDivElement>(null);
   /** Latch desktop once on client — mobile path never enters desktop swap/hide. */
@@ -114,9 +99,8 @@ export function ProgramsOfferSectionLazy({ browseSibling = false, ...props }: Pr
   );
   const [forcePackDetails] = useState(() => hasPackDetailsDeepLink());
   const interactiveReady = useDeferredInteractiveOffers({
-    // Mobile unchanged. Desktop browse: no auto idle (see desktopInteractionOnly).
-    safetyMs: props.knightOnly ? 7000 : 6800,
-    desktopInteractionOnly: desktopBrowse,
+    safetyMs: props.knightOnly ? 7000 : 1000,
+    desktopInteractionOnly: false,
   });
   const ready = forcePackDetails || interactiveReady;
 
